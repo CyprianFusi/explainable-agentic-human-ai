@@ -1,0 +1,1001 @@
+seed,split,case_id,target,predicted,confidence,correct,complete,rag_top1_correct,baseline_supported,verified_supported,ready,reasons
+42,test,test-0000,supplier_quality,supplier_quality,0.991021311476707,True,True,False,False,True,True,
+42,test,test-0001,document_control,environmental_reporting,0.43999693478652485,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0002,training_records,training_records,0.7608113492090819,True,True,False,False,True,True,
+42,test,test-0003,environmental_reporting,environmental_reporting,0.8207031627101001,True,True,True,True,True,True,
+42,test,test-0004,document_control,document_control,0.9822028671132836,True,True,False,False,True,True,
+42,test,test-0005,training_records,training_records,0.578546516408724,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0006,document_control,document_control,0.8670982485575524,True,True,False,False,True,True,
+42,test,test-0007,environmental_reporting,environmental_reporting,0.4401287052741722,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0008,environmental_reporting,environmental_reporting,0.3501834175517729,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,test,test-0009,document_control,document_control,0.9037690655913518,True,True,False,False,True,True,
+42,test,test-0010,training_records,training_records,0.9527167882952171,True,True,False,False,True,True,
+42,test,test-0011,training_records,training_records,0.6313093143945928,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0012,training_records,document_control,0.6894407647904425,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0013,document_control,document_control,0.8997205734047536,True,True,False,False,True,True,
+42,test,test-0014,training_records,document_control,0.3657300866390105,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0015,training_records,training_records,0.9327203947144972,True,True,True,True,True,True,
+42,test,test-0016,document_control,document_control,0.5868268926827155,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0017,training_records,training_records,0.8597109349040295,True,False,False,False,True,False,Case record incomplete
+42,test,test-0018,environmental_reporting,environmental_reporting,0.4148925854765449,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0019,training_records,environmental_reporting,0.6707376581128891,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0020,environmental_reporting,environmental_reporting,0.4412274147850777,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0021,document_control,document_control,0.8609096894288151,True,True,False,False,True,True,
+42,test,test-0022,training_records,training_records,0.7569022756194114,True,True,False,False,True,True,
+42,test,test-0023,document_control,document_control,0.9159504876684569,True,True,False,False,True,True,
+42,test,test-0024,supplier_quality,supplier_quality,0.9353163982124073,True,True,False,False,True,True,
+42,test,test-0025,document_control,environmental_reporting,0.641793756016333,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0026,training_records,training_records,0.9073713249805105,True,True,True,True,True,True,
+42,test,test-0027,training_records,training_records,0.8277593793708956,True,True,True,True,True,True,
+42,test,test-0028,environmental_reporting,environmental_reporting,0.3205121298214741,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,test,test-0029,training_records,training_records,0.9723074098409307,True,True,True,True,True,True,
+42,test,test-0030,document_control,environmental_reporting,0.42310195657354877,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0031,environmental_reporting,environmental_reporting,0.5947447369928816,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0032,training_records,training_records,0.5610675586735386,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0033,supplier_quality,training_records,0.6334009036240391,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0034,training_records,training_records,0.8426156535200956,True,True,True,True,True,True,
+42,test,test-0035,document_control,document_control,0.640792313712736,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0036,document_control,document_control,0.5073368680853405,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0037,document_control,document_control,0.7254882509456931,True,True,False,False,True,True,
+42,test,test-0038,environmental_reporting,environmental_reporting,0.9923996770281467,True,True,True,True,True,True,
+42,test,test-0039,training_records,training_records,0.7718296340714231,True,True,True,True,True,True,
+42,test,test-0040,environmental_reporting,environmental_reporting,0.8823884187687008,True,False,True,True,True,False,Case record incomplete
+42,test,test-0041,training_records,training_records,0.44938780739007234,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0042,document_control,training_records,0.707210069383971,False,True,False,True,True,True,
+42,test,test-0043,document_control,training_records,0.6245771869191794,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0044,document_control,environmental_reporting,0.4102707748903432,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0045,environmental_reporting,environmental_reporting,0.5354690193099927,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0046,environmental_reporting,environmental_reporting,0.984445858318007,True,True,True,True,True,True,
+42,test,test-0047,supplier_quality,supplier_quality,0.9927291780896674,True,True,True,True,True,True,
+42,test,test-0048,supplier_quality,document_control,0.896384387102,False,True,False,False,True,True,
+42,test,test-0049,environmental_reporting,environmental_reporting,0.408328299832554,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0050,training_records,training_records,0.678433180931009,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0051,training_records,training_records,0.7034126247763562,True,True,True,True,True,True,
+42,test,test-0052,training_records,environmental_reporting,0.5384394086382812,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0053,training_records,document_control,0.47324812848690384,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0054,document_control,document_control,0.7767477567218799,True,True,False,False,True,True,
+42,test,test-0055,environmental_reporting,environmental_reporting,0.7799091092226795,True,True,True,True,True,True,
+42,test,test-0056,training_records,training_records,0.9198271838019072,True,False,True,True,True,False,Case record incomplete
+42,test,test-0057,document_control,document_control,0.39637379560213837,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0058,document_control,document_control,0.5868268926827155,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0059,environmental_reporting,supplier_quality,0.6392929262503737,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0060,training_records,document_control,0.504582702642091,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0061,supplier_quality,supplier_quality,0.9994627994041101,True,True,True,True,True,True,
+42,test,test-0062,supplier_quality,environmental_reporting,0.33663623737088477,False,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,test,test-0063,document_control,environmental_reporting,0.9298817621977855,False,True,False,True,True,True,
+42,test,test-0064,document_control,document_control,0.5170282786623547,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0065,environmental_reporting,environmental_reporting,0.8529820053555698,True,True,True,True,True,True,
+42,test,test-0066,supplier_quality,supplier_quality,0.6071646768929978,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0067,document_control,document_control,0.8324787837921113,True,False,False,False,True,False,Case record incomplete
+42,test,test-0068,training_records,training_records,0.5334662833588276,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0069,environmental_reporting,environmental_reporting,0.9975725070571166,True,True,True,True,True,True,
+42,test,test-0070,supplier_quality,supplier_quality,0.9711609196173244,True,True,True,True,True,True,
+42,test,test-0071,supplier_quality,supplier_quality,0.38951988674350274,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0072,training_records,training_records,0.4234915020869659,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0073,supplier_quality,supplier_quality,0.7528016648450708,True,True,True,True,True,True,
+42,test,test-0074,document_control,document_control,0.7979605474754731,True,True,False,False,True,True,
+42,test,test-0075,training_records,training_records,0.6832795376219089,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0076,environmental_reporting,environmental_reporting,0.962695557918862,True,False,True,True,True,False,Case record incomplete
+42,test,test-0077,environmental_reporting,environmental_reporting,0.4890696848405727,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0078,environmental_reporting,environmental_reporting,0.9723843273532025,True,True,True,True,True,True,
+42,test,test-0079,training_records,supplier_quality,0.46721651574547324,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0080,supplier_quality,training_records,0.48588944109439636,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0081,environmental_reporting,environmental_reporting,0.8353217301474832,True,True,True,True,True,True,
+42,test,test-0082,training_records,training_records,0.871779786737676,True,True,True,True,True,True,
+42,test,test-0083,training_records,training_records,0.8596275127876046,True,True,True,True,True,True,
+42,test,test-0084,environmental_reporting,environmental_reporting,0.7334180909562216,True,False,True,True,True,False,Case record incomplete
+42,test,test-0085,document_control,document_control,0.4506986972424913,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0086,training_records,document_control,0.3720996685393724,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0087,training_records,training_records,0.8870091846004412,True,True,False,False,True,True,
+42,test,test-0088,environmental_reporting,environmental_reporting,0.7250693248304213,True,True,True,True,True,True,
+42,test,test-0089,document_control,environmental_reporting,0.5066288790205571,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0090,training_records,training_records,0.9995961359023242,True,True,True,True,True,True,
+42,test,test-0091,supplier_quality,environmental_reporting,0.4148925854765449,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0092,environmental_reporting,environmental_reporting,0.9314367810939566,True,True,True,True,True,True,
+42,test,test-0093,environmental_reporting,environmental_reporting,0.5394112347370378,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0094,training_records,training_records,0.8246562240065557,True,False,True,True,True,False,Case record incomplete
+42,test,test-0095,training_records,training_records,0.6591524475117071,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0096,document_control,document_control,0.9384909047204333,True,True,False,False,True,True,
+42,test,test-0097,document_control,document_control,0.9678031244142328,True,False,False,False,True,False,Case record incomplete
+42,test,test-0098,environmental_reporting,training_records,0.8862905376535573,False,True,True,False,True,True,
+42,test,test-0099,supplier_quality,document_control,0.40549376110799695,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0100,environmental_reporting,environmental_reporting,0.9602841829437236,True,True,True,True,True,True,
+42,test,test-0101,training_records,training_records,0.5329820352514855,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0102,environmental_reporting,environmental_reporting,0.8685809020601861,True,True,True,True,True,True,
+42,test,test-0103,document_control,environmental_reporting,0.8529820053555698,False,True,False,True,True,True,
+42,test,test-0104,training_records,training_records,0.7837133217597061,True,True,True,True,True,True,
+42,test,test-0105,document_control,document_control,0.606979053915829,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0106,supplier_quality,training_records,0.5902086408701274,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0107,supplier_quality,training_records,0.6971376633727573,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0108,supplier_quality,environmental_reporting,0.6945159589275645,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0109,supplier_quality,supplier_quality,0.4838064765643389,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0110,supplier_quality,supplier_quality,0.7997059903549707,True,True,False,False,True,True,
+42,test,test-0111,environmental_reporting,environmental_reporting,0.8857668037233154,True,True,True,True,True,True,
+42,test,test-0112,supplier_quality,environmental_reporting,0.5257299668164831,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0113,document_control,document_control,0.9911749544494708,True,True,False,False,True,True,
+42,test,test-0114,document_control,document_control,0.9929838100943499,True,True,False,False,True,True,
+42,test,test-0115,environmental_reporting,environmental_reporting,0.46890788146417084,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0116,environmental_reporting,training_records,0.5542740382670474,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0117,environmental_reporting,environmental_reporting,0.9923996770281467,True,True,True,True,True,True,
+42,test,test-0118,training_records,training_records,0.9422234207908593,True,True,True,True,True,True,
+42,test,test-0119,document_control,environmental_reporting,0.431893183496592,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0120,document_control,document_control,0.956325956443689,True,True,False,False,True,True,
+42,test,test-0121,supplier_quality,supplier_quality,0.8807779698281031,True,True,True,True,True,True,
+42,test,test-0122,document_control,document_control,0.9912901339967297,True,True,False,False,True,True,
+42,test,test-0123,document_control,document_control,0.5656115855968129,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0124,training_records,training_records,0.9911110441103715,True,False,True,True,True,False,Case record incomplete
+42,test,test-0125,document_control,document_control,0.9488299760553448,True,False,False,False,True,False,Case record incomplete
+42,test,test-0126,environmental_reporting,environmental_reporting,0.5947447369928816,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0127,environmental_reporting,environmental_reporting,0.8527869506959047,True,True,True,True,True,True,
+42,test,test-0128,supplier_quality,supplier_quality,0.9848647171917957,True,False,False,False,True,False,Case record incomplete
+42,test,test-0129,training_records,training_records,0.997088446797135,True,True,False,False,True,True,
+42,test,test-0130,environmental_reporting,environmental_reporting,0.9745027917506235,True,True,True,True,True,True,
+42,test,test-0131,supplier_quality,supplier_quality,0.9805976538617202,True,True,True,True,True,True,
+42,test,test-0132,document_control,document_control,0.992700756000206,True,True,False,False,True,True,
+42,test,test-0133,environmental_reporting,environmental_reporting,0.9718939455147444,True,True,True,True,True,True,
+42,test,test-0134,document_control,document_control,0.9398301656433267,True,True,False,False,True,True,
+42,test,test-0135,environmental_reporting,environmental_reporting,0.9743855247473943,True,True,True,True,True,True,
+42,test,test-0136,training_records,training_records,0.9801138591232196,True,True,True,True,True,True,
+42,test,test-0137,supplier_quality,supplier_quality,0.8204755220036893,True,True,True,True,True,True,
+42,test,test-0138,training_records,training_records,0.9662835145713787,True,True,True,True,True,True,
+42,test,test-0139,environmental_reporting,environmental_reporting,0.9730326468302811,True,True,True,True,True,True,
+42,test,test-0140,training_records,training_records,0.5824525469547797,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0141,training_records,training_records,0.7923213918379455,True,True,True,True,True,True,
+42,test,test-0142,supplier_quality,supplier_quality,0.9872707406699912,True,True,False,False,True,True,
+42,test,test-0143,environmental_reporting,environmental_reporting,0.962695557918862,True,True,True,True,True,True,
+42,test,test-0144,environmental_reporting,environmental_reporting,0.9723843273532025,True,False,True,True,True,False,Case record incomplete
+42,test,test-0145,document_control,document_control,0.7826695111055979,True,True,False,False,True,True,
+42,test,test-0146,environmental_reporting,document_control,0.5145220233784482,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0147,training_records,training_records,0.5744374136471166,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0148,environmental_reporting,environmental_reporting,0.7628974175692109,True,True,True,True,True,True,
+42,test,test-0149,environmental_reporting,environmental_reporting,0.8269571408200646,True,False,True,True,True,False,Case record incomplete
+42,test,test-0150,document_control,document_control,0.6068461633516212,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0151,document_control,document_control,0.9789119767604734,True,True,False,False,True,True,
+42,test,test-0152,document_control,training_records,0.5744374136471166,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0153,environmental_reporting,environmental_reporting,0.9312164156497161,True,True,True,True,True,True,
+42,test,test-0154,document_control,document_control,0.979213467983255,True,False,False,False,True,False,Case record incomplete
+42,test,test-0155,environmental_reporting,environmental_reporting,0.9983445619589607,True,True,True,True,True,True,
+42,test,test-0156,supplier_quality,supplier_quality,0.9198098766671642,True,True,False,False,True,True,
+42,test,test-0157,supplier_quality,supplier_quality,0.5713710188250912,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0158,training_records,training_records,0.7608113492090819,True,True,False,False,True,True,
+42,test,test-0159,document_control,document_control,0.9956428520550541,True,True,False,False,True,True,
+42,test,test-0160,training_records,training_records,0.9617380459018122,True,True,True,True,True,True,
+42,test,test-0161,document_control,document_control,0.9991989790740812,True,True,False,False,True,True,
+42,test,test-0162,environmental_reporting,training_records,0.8276601601146949,False,True,False,True,True,True,
+42,test,test-0163,document_control,document_control,0.8670982485575524,True,True,False,False,True,True,
+42,test,test-0164,training_records,environmental_reporting,0.7825680556069298,False,True,False,True,True,True,
+42,test,test-0165,document_control,supplier_quality,0.38951988674350274,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0166,supplier_quality,supplier_quality,0.9997035131135289,True,True,False,False,True,True,
+42,test,test-0167,environmental_reporting,environmental_reporting,0.7878705012031141,True,True,True,True,True,True,
+42,test,test-0168,supplier_quality,supplier_quality,0.5993664427598216,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0169,supplier_quality,supplier_quality,0.9592431564505706,True,True,True,True,True,True,
+42,test,test-0170,supplier_quality,supplier_quality,0.7417935909771394,True,True,False,False,True,True,
+42,test,test-0171,training_records,training_records,0.5542740382670474,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0172,training_records,training_records,0.9561167626332882,True,True,True,True,True,True,
+42,test,test-0173,document_control,training_records,0.6599069202145066,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0174,document_control,document_control,0.9677166340693206,True,True,False,False,True,True,
+42,test,test-0175,supplier_quality,supplier_quality,0.8513296271438228,True,True,True,True,True,True,
+42,test,test-0176,supplier_quality,supplier_quality,0.9879286815871446,True,True,False,False,True,True,
+42,test,test-0177,document_control,supplier_quality,0.7894867660866793,False,True,False,True,True,True,
+42,test,test-0178,document_control,document_control,0.9494141230334622,True,True,False,False,True,True,
+42,test,test-0179,supplier_quality,supplier_quality,0.765555314181835,True,False,True,True,True,False,Case record incomplete
+42,test,test-0180,document_control,document_control,0.504582702642091,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0181,document_control,document_control,0.7559356016689878,True,False,False,False,True,False,Case record incomplete
+42,test,test-0182,training_records,supplier_quality,0.3637660421383103,False,False,True,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,test,test-0183,training_records,supplier_quality,0.4390777180327366,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0184,document_control,document_control,0.6275587495015276,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0185,training_records,document_control,0.8648566396131779,False,True,True,False,True,True,
+42,test,test-0186,environmental_reporting,environmental_reporting,0.9891128559344802,True,True,True,True,True,True,
+42,test,test-0187,document_control,document_control,0.9498310124780008,True,True,False,False,True,True,
+42,test,test-0188,document_control,document_control,0.7932020124449123,True,False,False,False,True,False,Case record incomplete
+42,test,test-0189,environmental_reporting,environmental_reporting,0.987668526547422,True,False,True,True,True,False,Case record incomplete
+42,test,test-0190,document_control,supplier_quality,0.5993664427598216,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0191,training_records,training_records,0.7851541969446284,True,True,True,True,True,True,
+42,test,test-0192,document_control,document_control,0.7254882509456931,True,False,False,False,True,False,Case record incomplete
+42,test,test-0193,training_records,training_records,0.809250343223364,True,True,True,True,True,True,
+42,test,test-0194,environmental_reporting,environmental_reporting,0.9993064345425666,True,True,True,True,True,True,
+42,test,test-0195,document_control,environmental_reporting,0.5947447369928816,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0196,document_control,document_control,0.5994523678285513,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0197,document_control,document_control,0.8609096894288151,True,True,False,False,True,True,
+42,test,test-0198,training_records,document_control,0.7199560449931017,False,True,True,False,True,True,
+42,test,test-0199,environmental_reporting,environmental_reporting,0.28873745587865524,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,test,test-0200,document_control,document_control,0.9678031244142328,True,True,False,False,True,True,
+42,test,test-0201,supplier_quality,training_records,0.6291022712832959,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0202,environmental_reporting,environmental_reporting,0.9775851762764223,True,True,True,True,True,True,
+42,test,test-0203,document_control,training_records,0.7851541969446284,False,False,False,True,True,False,Case record incomplete
+42,test,test-0204,training_records,training_records,0.9346927987425709,True,True,True,True,True,True,
+42,test,test-0205,supplier_quality,document_control,0.8977677709656008,False,True,True,False,True,True,
+42,test,test-0206,environmental_reporting,supplier_quality,0.3698964804763228,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0207,document_control,document_control,0.7827302733606673,True,True,False,False,True,True,
+42,test,test-0208,supplier_quality,supplier_quality,0.5713710188250912,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0209,supplier_quality,supplier_quality,0.6071646768929978,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0210,supplier_quality,document_control,0.5948016750087386,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0211,environmental_reporting,environmental_reporting,0.9979950138472059,True,True,True,True,True,True,
+42,test,test-0212,supplier_quality,environmental_reporting,0.8308415079287317,False,True,False,True,True,True,
+42,test,test-0213,supplier_quality,supplier_quality,0.8197633677879697,True,True,False,False,True,True,
+42,test,test-0214,document_control,document_control,0.5015162190122577,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0215,training_records,training_records,0.5484317267099597,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0216,training_records,training_records,0.9928122081503257,True,True,True,True,True,True,
+42,test,test-0217,document_control,document_control,0.9982124206055297,True,True,False,False,True,True,
+42,test,test-0218,supplier_quality,environmental_reporting,0.3205121298214741,False,False,True,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,test,test-0219,supplier_quality,supplier_quality,0.8927009130406034,True,True,True,True,True,True,
+42,test,test-0220,environmental_reporting,environmental_reporting,0.8305886035752208,True,True,True,True,True,True,
+42,test,test-0221,supplier_quality,document_control,0.9956428520550541,False,True,False,False,True,True,
+42,test,test-0222,supplier_quality,environmental_reporting,0.5521948429770412,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0223,training_records,training_records,0.9776751862831017,True,True,True,True,True,True,
+42,test,test-0224,document_control,document_control,0.9964289935022456,True,True,False,False,True,True,
+42,test,test-0225,training_records,training_records,0.9798223363172347,True,True,True,True,True,True,
+42,test,test-0226,document_control,document_control,0.9985403170670818,True,True,False,False,True,True,
+42,test,test-0227,environmental_reporting,environmental_reporting,0.390423697789613,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0228,training_records,training_records,0.4234915020869659,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0229,supplier_quality,supplier_quality,0.9814796282071321,True,True,True,True,True,True,
+42,test,test-0230,document_control,document_control,0.7213870431196366,True,True,False,False,True,True,
+42,test,test-0231,supplier_quality,supplier_quality,0.8652217873679301,True,True,False,False,True,True,
+42,test,test-0232,environmental_reporting,environmental_reporting,0.8602791416231537,True,False,True,True,True,False,Case record incomplete
+42,test,test-0233,environmental_reporting,environmental_reporting,0.7328729975852349,True,True,True,True,True,True,
+42,test,test-0234,environmental_reporting,environmental_reporting,0.9418480772299758,True,True,True,True,True,True,
+42,test,test-0235,training_records,training_records,0.8374057500521026,True,True,True,True,True,True,
+42,test,test-0236,supplier_quality,supplier_quality,0.9069707774336784,True,True,False,False,True,True,
+42,test,test-0237,training_records,training_records,0.9598657198544762,True,True,False,False,True,True,
+42,test,test-0238,environmental_reporting,environmental_reporting,0.4148925854765449,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0239,supplier_quality,supplier_quality,0.3192485719381263,True,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,test,test-0240,environmental_reporting,supplier_quality,0.45536087734606806,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0241,document_control,document_control,0.9402072632803651,True,True,False,False,True,True,
+42,test,test-0242,training_records,training_records,0.7941490830335443,True,True,False,False,True,True,
+42,test,test-0243,training_records,training_records,0.9290929519138145,True,True,True,True,True,True,
+42,test,test-0244,document_control,document_control,0.7701741018889565,True,True,False,False,True,True,
+42,test,test-0245,environmental_reporting,environmental_reporting,0.5384394086382812,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0246,supplier_quality,supplier_quality,0.956231839730068,True,False,False,False,True,False,Case record incomplete
+42,test,test-0247,training_records,training_records,0.9425971871330923,True,True,False,False,True,True,
+42,test,test-0248,supplier_quality,supplier_quality,0.45536087734606806,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0249,supplier_quality,supplier_quality,0.6449515207697945,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0250,training_records,training_records,0.9327203947144972,True,False,True,True,True,False,Case record incomplete
+42,test,test-0251,environmental_reporting,environmental_reporting,0.5602532254647052,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0252,supplier_quality,supplier_quality,0.9337699096429344,True,True,False,False,True,True,
+42,test,test-0253,supplier_quality,document_control,0.4509768275654343,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0254,environmental_reporting,environmental_reporting,0.9939917129619281,True,True,True,True,True,True,
+42,test,test-0255,environmental_reporting,environmental_reporting,0.8184796545673869,True,True,True,True,True,True,
+42,test,test-0256,environmental_reporting,environmental_reporting,0.9859149556685326,True,True,True,True,True,True,
+42,test,test-0257,supplier_quality,supplier_quality,0.8582512882807922,True,True,False,False,True,True,
+42,test,test-0258,training_records,training_records,0.8660566288681179,True,True,True,True,True,True,
+42,test,test-0259,training_records,environmental_reporting,0.4401287052741722,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0260,environmental_reporting,environmental_reporting,0.9525425774953069,True,True,True,True,True,True,
+42,test,test-0261,supplier_quality,document_control,0.4887148917425625,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0262,training_records,training_records,0.7080679699420831,True,True,True,True,True,True,
+42,test,test-0263,document_control,document_control,0.9720352847656647,True,True,False,False,True,True,
+42,test,test-0264,document_control,document_control,0.6258919826074087,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0265,supplier_quality,document_control,0.5516097377833005,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0266,supplier_quality,supplier_quality,0.5319164937114372,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0267,training_records,training_records,0.8256464378012603,True,True,True,True,True,True,
+42,test,test-0268,environmental_reporting,environmental_reporting,0.9718939455147444,True,True,True,True,True,True,
+42,test,test-0269,training_records,training_records,0.9417593573501155,True,True,True,True,True,True,
+42,test,test-0270,supplier_quality,supplier_quality,0.8754098178442938,True,True,True,True,True,True,
+42,test,test-0271,document_control,document_control,0.9243692456027442,True,True,False,False,True,True,
+42,test,test-0272,environmental_reporting,environmental_reporting,0.9487965199630026,True,True,True,True,True,True,
+42,test,test-0273,environmental_reporting,environmental_reporting,0.7505306929596299,True,True,True,True,True,True,
+42,test,test-0274,environmental_reporting,environmental_reporting,0.9575708980795484,True,True,True,True,True,True,
+42,test,test-0275,environmental_reporting,document_control,0.4505507481248145,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0276,training_records,supplier_quality,0.38951988674350274,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0277,supplier_quality,supplier_quality,0.9957421867083944,True,True,False,False,True,True,
+42,test,test-0278,document_control,supplier_quality,0.5993664427598216,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0279,supplier_quality,training_records,0.41055075500156946,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0280,training_records,document_control,0.9083178251728662,False,True,True,False,True,True,
+42,test,test-0281,supplier_quality,supplier_quality,0.8273178900510803,True,True,True,True,True,True,
+42,test,test-0282,supplier_quality,supplier_quality,0.9683957892041681,True,True,False,False,True,True,
+42,test,test-0283,environmental_reporting,environmental_reporting,0.550541249932513,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0284,document_control,document_control,0.7615404030678512,True,True,False,False,True,True,
+42,test,test-0285,environmental_reporting,environmental_reporting,0.9901375196990714,True,True,True,True,True,True,
+42,test,test-0286,document_control,document_control,0.7701741018889565,True,True,False,False,True,True,
+42,test,test-0287,environmental_reporting,environmental_reporting,0.9609793306942874,True,True,True,True,True,True,
+42,test,test-0288,supplier_quality,supplier_quality,0.5713710188250912,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0289,training_records,training_records,0.9758566340932249,True,True,True,True,True,True,
+42,test,test-0290,environmental_reporting,environmental_reporting,0.4456594817514575,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0291,environmental_reporting,environmental_reporting,0.9244690577753324,True,True,True,True,True,True,
+42,test,test-0292,document_control,document_control,0.5073368680853405,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0293,environmental_reporting,environmental_reporting,0.9965221161074717,True,True,True,True,True,True,
+42,test,test-0294,training_records,training_records,0.7450465161736793,True,True,True,True,True,True,
+42,test,test-0295,supplier_quality,environmental_reporting,0.4607917100982551,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0296,document_control,document_control,0.815568588228098,True,True,False,False,True,True,
+42,test,test-0297,document_control,document_control,0.9379354083593039,True,True,False,False,True,True,
+42,test,test-0298,supplier_quality,supplier_quality,0.9729780027353879,True,True,False,False,True,True,
+42,test,test-0299,environmental_reporting,environmental_reporting,0.9982181560998166,True,False,True,True,True,False,Case record incomplete
+42,test,test-0300,environmental_reporting,environmental_reporting,0.9990551614316717,True,True,True,True,True,True,
+42,test,test-0301,document_control,document_control,0.6689204872800446,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0302,training_records,environmental_reporting,0.33663623737088477,False,True,True,False,False,False,Unknown source; Below confidence threshold
+42,test,test-0303,training_records,training_records,0.6735203126697398,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0304,supplier_quality,supplier_quality,0.5446381988447411,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0305,supplier_quality,supplier_quality,0.9615533592706967,True,True,True,True,True,True,
+42,test,test-0306,supplier_quality,supplier_quality,0.9005242382786471,True,True,True,True,True,True,
+42,test,test-0307,training_records,training_records,0.37858782358815085,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0308,environmental_reporting,environmental_reporting,0.7334180909562216,True,False,True,True,True,False,Case record incomplete
+42,test,test-0309,document_control,document_control,0.9640998260535435,True,True,False,False,True,True,
+42,test,test-0310,training_records,training_records,0.7569022756194114,True,True,False,False,True,True,
+42,test,test-0311,environmental_reporting,environmental_reporting,0.9923766932769644,True,True,True,True,True,True,
+42,test,test-0312,environmental_reporting,environmental_reporting,0.9575708980795484,True,True,True,True,True,True,
+42,test,test-0313,document_control,environmental_reporting,0.5113073018412568,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0314,environmental_reporting,environmental_reporting,0.6221513795673743,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0315,document_control,environmental_reporting,0.5521948429770412,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0316,document_control,document_control,0.5986938375823094,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0317,training_records,training_records,0.7647833058436495,True,True,True,True,True,True,
+42,test,test-0318,document_control,document_control,0.9678031244142328,True,False,False,False,True,False,Case record incomplete
+42,test,test-0319,document_control,document_control,0.5979255714236064,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0320,environmental_reporting,environmental_reporting,0.7250693248304213,True,False,True,True,True,False,Case record incomplete
+42,test,test-0321,document_control,document_control,0.617468720383316,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0322,supplier_quality,supplier_quality,0.8057370827739773,True,True,False,False,True,True,
+42,test,test-0323,environmental_reporting,environmental_reporting,0.9690487981515686,True,True,True,True,True,True,
+42,test,test-0324,training_records,document_control,0.9710031542793663,False,True,True,False,True,True,
+42,test,test-0325,supplier_quality,supplier_quality,0.9933811366456002,True,True,True,True,True,True,
+42,test,test-0326,environmental_reporting,environmental_reporting,0.9536168710732786,True,True,True,True,True,True,
+42,test,test-0327,supplier_quality,supplier_quality,0.850876832285298,True,True,True,True,True,True,
+42,test,test-0328,supplier_quality,supplier_quality,0.9959462208217199,True,False,False,False,True,False,Case record incomplete
+42,test,test-0329,supplier_quality,supplier_quality,0.8112615795835952,True,True,False,False,True,True,
+42,test,test-0330,document_control,document_control,0.9159504876684569,True,True,False,False,True,True,
+42,test,test-0331,supplier_quality,supplier_quality,0.9636903622374926,True,True,False,False,True,True,
+42,test,test-0332,training_records,training_records,0.9857046490959477,True,True,True,True,True,True,
+42,test,test-0333,document_control,document_control,0.6100097282187099,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0334,training_records,training_records,0.9399999706575266,True,True,True,True,True,True,
+42,test,test-0335,environmental_reporting,supplier_quality,0.3192485719381263,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,test,test-0336,supplier_quality,supplier_quality,0.987646207609155,True,True,True,True,True,True,
+42,test,test-0337,supplier_quality,supplier_quality,0.9759742837839598,True,True,False,False,True,True,
+42,test,test-0338,document_control,environmental_reporting,0.5215551988458681,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0339,document_control,document_control,0.7520474858619914,True,True,False,False,True,True,
+42,test,test-0340,supplier_quality,document_control,0.513760884969944,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0341,supplier_quality,training_records,0.7209925398986793,False,False,False,True,True,False,Case record incomplete
+42,test,test-0342,environmental_reporting,environmental_reporting,0.9021858997862061,True,True,True,True,True,True,
+42,test,test-0343,environmental_reporting,environmental_reporting,0.8857668037233154,True,True,True,True,True,True,
+42,test,test-0344,supplier_quality,document_control,0.3720996685393724,False,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0345,environmental_reporting,environmental_reporting,0.5670623896852561,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0346,training_records,training_records,0.707210069383971,True,True,True,True,True,True,
+42,test,test-0347,training_records,training_records,0.6244550761042008,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0348,training_records,training_records,0.8211558534539535,True,True,True,True,True,True,
+42,test,test-0349,supplier_quality,supplier_quality,0.4838064765643389,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0350,training_records,training_records,0.9501088777407346,True,True,True,True,True,True,
+42,test,test-0351,training_records,training_records,0.8106226281712537,True,True,True,True,True,True,
+42,test,test-0352,document_control,environmental_reporting,0.6307849646343856,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0353,training_records,training_records,0.7647833058436495,True,True,True,True,True,True,
+42,test,test-0354,training_records,supplier_quality,0.37949694334271505,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0355,supplier_quality,supplier_quality,0.4390777180327366,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0356,environmental_reporting,environmental_reporting,0.9201518815503066,True,True,True,True,True,True,
+42,test,test-0357,document_control,environmental_reporting,0.7784318110917839,False,True,False,True,True,True,
+42,test,test-0358,supplier_quality,environmental_reporting,0.3830229484487306,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0359,document_control,document_control,0.9677166340693206,True,True,False,False,True,True,
+42,test,test-0360,environmental_reporting,environmental_reporting,0.9904418001516219,True,True,True,True,True,True,
+42,test,test-0361,supplier_quality,environmental_reporting,0.406792876447346,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0362,environmental_reporting,environmental_reporting,0.8772312367626723,True,True,True,True,True,True,
+42,test,test-0363,document_control,document_control,0.585320471576087,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0364,environmental_reporting,environmental_reporting,0.8823884187687008,True,True,True,True,True,True,
+42,test,test-0365,training_records,training_records,0.5329820352514855,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0366,document_control,document_control,0.504582702642091,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0367,environmental_reporting,environmental_reporting,0.8308415079287317,True,True,True,True,True,True,
+42,test,test-0368,supplier_quality,supplier_quality,0.9255324543713016,True,True,True,True,True,True,
+42,test,test-0369,training_records,training_records,0.5572138253260881,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0370,document_control,document_control,0.7103535391712826,True,True,False,False,True,True,
+42,test,test-0371,document_control,document_control,0.6894407647904425,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0372,environmental_reporting,environmental_reporting,0.6264502819417348,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0373,supplier_quality,supplier_quality,0.9840481031928869,True,True,True,True,True,True,
+42,test,test-0374,training_records,training_records,0.5542740382670474,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0375,environmental_reporting,environmental_reporting,0.8568347858784318,True,False,True,True,True,False,Case record incomplete
+42,test,test-0376,training_records,training_records,0.9990880204576681,True,True,True,True,True,True,
+42,test,test-0377,environmental_reporting,environmental_reporting,0.8334548962219088,True,True,True,True,True,True,
+42,test,test-0378,document_control,document_control,0.8642143095645393,True,True,False,False,True,True,
+42,test,test-0379,environmental_reporting,environmental_reporting,0.9990467173119227,True,True,True,True,True,True,
+42,test,test-0380,training_records,training_records,0.642275112369466,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0381,supplier_quality,training_records,0.6249463041169463,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0382,supplier_quality,supplier_quality,0.956231839730068,True,True,False,False,True,True,
+42,test,test-0383,supplier_quality,supplier_quality,0.5270773715553446,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0384,training_records,supplier_quality,0.4752296473925332,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0385,training_records,training_records,0.9907001659769102,True,True,True,True,True,True,
+42,test,test-0386,supplier_quality,supplier_quality,0.7582502764592143,True,True,True,True,True,True,
+42,test,test-0387,supplier_quality,environmental_reporting,0.43999693478652485,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0388,supplier_quality,environmental_reporting,0.7077010346038539,False,True,False,True,True,True,
+42,test,test-0389,document_control,environmental_reporting,0.4148925854765449,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0390,document_control,document_control,0.8115846056170991,True,True,False,False,True,True,
+42,test,test-0391,training_records,training_records,0.6313093143945928,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0392,training_records,training_records,0.9561167626332882,True,True,True,True,True,True,
+42,test,test-0393,training_records,training_records,0.7811411403797279,True,True,False,False,True,True,
+42,test,test-0394,environmental_reporting,environmental_reporting,0.6550494185887046,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0395,document_control,document_control,0.5953402083478951,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0396,environmental_reporting,environmental_reporting,0.28873745587865524,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,test,test-0397,document_control,environmental_reporting,0.6687089156097218,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0398,supplier_quality,supplier_quality,0.9476243165331567,True,True,False,False,True,True,
+42,test,test-0399,environmental_reporting,environmental_reporting,0.969253998778469,True,True,True,True,True,True,
+42,test,test-0400,supplier_quality,supplier_quality,0.928890028900042,True,True,True,True,True,True,
+42,test,test-0401,document_control,training_records,0.5329820352514855,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0402,environmental_reporting,environmental_reporting,0.8207031627101001,True,False,True,True,True,False,Case record incomplete
+42,test,test-0403,document_control,document_control,0.39637379560213837,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0404,document_control,document_control,0.7709786741399134,True,True,False,False,True,True,
+42,test,test-0405,training_records,training_records,0.4234915020869659,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0406,supplier_quality,supplier_quality,0.9953331943568102,True,True,False,False,True,True,
+42,test,test-0407,document_control,training_records,0.6313093143945928,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0408,document_control,document_control,0.7048551031510324,True,True,False,False,True,True,
+42,test,test-0409,supplier_quality,supplier_quality,0.6584544864020885,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0410,supplier_quality,supplier_quality,0.9952862849814075,True,True,False,False,True,True,
+42,test,test-0411,document_control,document_control,0.8988051412937424,True,True,False,False,True,True,
+42,test,test-0412,document_control,document_control,0.5145220233784482,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0413,document_control,document_control,0.7225589271176244,True,True,False,False,True,True,
+42,test,test-0414,supplier_quality,supplier_quality,0.509925212395062,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0415,supplier_quality,environmental_reporting,0.5730317121704042,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0416,training_records,training_records,0.9451752825042481,True,True,True,True,True,True,
+42,test,test-0417,environmental_reporting,environmental_reporting,0.9730326468302811,True,True,True,True,True,True,
+42,test,test-0418,document_control,document_control,0.9846193654878557,True,True,False,False,True,True,
+42,test,test-0419,supplier_quality,supplier_quality,0.9624972567241924,True,True,True,True,True,True,
+42,test,test-0420,training_records,training_records,0.4042943778418454,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0421,supplier_quality,supplier_quality,0.9961539525592625,True,True,True,True,True,True,
+42,test,test-0422,supplier_quality,supplier_quality,0.9961539525592625,True,True,True,True,True,True,
+42,test,test-0423,supplier_quality,supplier_quality,0.9994359721486151,True,True,True,True,True,True,
+42,test,test-0424,training_records,training_records,0.9797433091906944,True,True,True,True,True,True,
+42,test,test-0425,training_records,training_records,0.44938780739007234,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0426,environmental_reporting,environmental_reporting,0.7328729975852349,True,True,True,True,True,True,
+42,test,test-0427,document_control,document_control,0.7615404030678512,True,True,False,False,True,True,
+42,test,test-0428,supplier_quality,supplier_quality,0.9549794405103141,True,True,False,False,True,True,
+42,test,test-0429,document_control,document_control,0.8017870980747391,True,True,False,False,True,True,
+42,test,test-0430,training_records,training_records,0.9389488786104654,True,False,False,False,True,False,Case record incomplete
+42,test,test-0431,environmental_reporting,training_records,0.6067731658625113,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0432,environmental_reporting,environmental_reporting,0.8970806820117971,True,True,True,True,True,True,
+42,test,test-0433,training_records,environmental_reporting,0.9327476398841429,False,True,False,True,True,True,
+42,test,test-0434,training_records,environmental_reporting,0.4607917100982551,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0435,training_records,document_control,0.6275587495015276,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0436,supplier_quality,supplier_quality,0.9930038791556187,True,True,False,False,True,True,
+42,test,test-0437,supplier_quality,environmental_reporting,0.3332842749285381,False,True,True,False,False,False,Unknown source; Below confidence threshold
+42,test,test-0438,environmental_reporting,supplier_quality,0.38613466712796857,False,True,False,False,True,False,Below confidence threshold
+42,test,test-0439,environmental_reporting,environmental_reporting,0.9610258710347824,True,True,True,True,True,True,
+42,test,test-0440,supplier_quality,environmental_reporting,0.3205121298214741,False,False,True,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,test,test-0441,training_records,training_records,0.9995094690931501,True,False,True,True,True,False,Case record incomplete
+42,test,test-0442,training_records,training_records,0.7093755841301728,True,True,False,False,True,True,
+42,test,test-0443,document_control,document_control,0.715167170956746,True,True,False,False,True,True,
+42,test,test-0444,training_records,training_records,0.9158183809677434,True,True,True,True,True,True,
+42,test,test-0445,document_control,environmental_reporting,0.5323016388572326,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0446,supplier_quality,supplier_quality,0.989912599474494,True,True,False,False,True,True,
+42,test,test-0447,environmental_reporting,environmental_reporting,0.8772312367626723,True,True,True,True,True,True,
+42,test,test-0448,training_records,training_records,0.8211558534539535,True,True,True,True,True,True,
+42,test,test-0449,environmental_reporting,environmental_reporting,0.971363217163906,True,True,True,True,True,True,
+42,test,test-0450,training_records,training_records,0.7923213918379455,True,True,True,True,True,True,
+42,test,test-0451,environmental_reporting,environmental_reporting,0.550541249932513,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0452,document_control,training_records,0.46301096032647954,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0453,environmental_reporting,environmental_reporting,0.679591654505507,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0454,training_records,training_records,0.7608113492090819,True,True,False,False,True,True,
+42,test,test-0455,supplier_quality,supplier_quality,0.9973502413589487,True,True,False,False,True,True,
+42,test,test-0456,supplier_quality,supplier_quality,0.9353163982124073,True,True,False,False,True,True,
+42,test,test-0457,training_records,supplier_quality,0.607410597756311,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0458,document_control,document_control,0.9899142554256254,True,True,False,False,True,True,
+42,test,test-0459,supplier_quality,supplier_quality,0.9807830931997108,True,False,True,True,True,False,Case record incomplete
+42,test,test-0460,supplier_quality,supplier_quality,0.4806363977610778,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0461,supplier_quality,environmental_reporting,0.6410198000185919,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0462,supplier_quality,supplier_quality,0.7958053132999124,True,True,True,True,True,True,
+42,test,test-0463,environmental_reporting,environmental_reporting,0.8534141245279616,True,True,True,True,True,True,
+42,test,test-0464,document_control,document_control,0.9498310124780008,True,True,False,False,True,True,
+42,test,test-0465,supplier_quality,supplier_quality,0.8990003883219819,True,True,True,True,True,True,
+42,test,test-0466,supplier_quality,environmental_reporting,0.6297463966246168,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0467,supplier_quality,supplier_quality,0.9973225804370225,True,False,False,False,True,False,Case record incomplete
+42,test,test-0468,environmental_reporting,environmental_reporting,0.9580181822529554,True,True,True,True,True,True,
+42,test,test-0469,supplier_quality,supplier_quality,0.9078880551457972,True,True,True,True,True,True,
+42,test,test-0470,training_records,training_records,0.8944212261854502,True,True,True,True,True,True,
+42,test,test-0471,training_records,environmental_reporting,0.4643648629437442,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0472,document_control,document_control,0.7529880778055601,True,True,False,False,True,True,
+42,test,test-0473,supplier_quality,supplier_quality,0.3063716378697214,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,test,test-0474,supplier_quality,supplier_quality,0.8112615795835952,True,True,False,False,True,True,
+42,test,test-0475,supplier_quality,supplier_quality,0.4752296473925332,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0476,environmental_reporting,environmental_reporting,0.6945159589275645,True,True,True,True,True,False,Below confidence threshold
+42,test,test-0477,document_control,document_control,0.5936887920416087,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0478,supplier_quality,supplier_quality,0.9733380769522153,True,True,False,False,True,True,
+42,test,test-0479,supplier_quality,supplier_quality,0.928890028900042,True,True,True,True,True,True,
+42,test,test-0480,document_control,document_control,0.9843114345077625,True,True,False,False,True,True,
+42,test,test-0481,document_control,document_control,0.8982028357499894,True,True,False,False,True,True,
+42,test,test-0482,training_records,document_control,0.47792050149007287,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0483,environmental_reporting,environmental_reporting,0.7740087764213247,True,False,True,True,True,False,Case record incomplete
+42,test,test-0484,supplier_quality,supplier_quality,0.4955034382870452,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0485,document_control,document_control,0.9710031542793663,True,True,False,False,True,True,
+42,test,test-0486,supplier_quality,supplier_quality,0.956231839730068,True,True,False,False,True,True,
+42,test,test-0487,document_control,document_control,0.6684806857007298,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0488,supplier_quality,supplier_quality,0.6388726026682845,True,True,False,False,True,False,Below confidence threshold
+42,test,test-0489,document_control,document_control,0.9968021237805761,True,True,False,False,True,True,
+42,test,test-0490,training_records,training_records,0.9857046490959477,True,False,True,True,True,False,Case record incomplete
+42,test,test-0491,environmental_reporting,document_control,0.617468720383316,False,True,True,False,True,False,Below confidence threshold
+42,test,test-0492,environmental_reporting,environmental_reporting,0.8184796545673869,True,False,True,True,True,False,Case record incomplete
+42,test,test-0493,document_control,document_control,0.9895289621451585,True,True,False,False,True,True,
+42,test,test-0494,environmental_reporting,environmental_reporting,0.7687639741649952,True,True,True,True,True,True,
+42,test,test-0495,document_control,document_control,0.41330288945510973,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,test,test-0496,supplier_quality,supplier_quality,0.8022662274989462,True,True,False,False,True,True,
+42,test,test-0497,environmental_reporting,environmental_reporting,0.9433714272017035,True,True,True,True,True,True,
+42,test,test-0498,document_control,supplier_quality,0.46420429302564814,False,True,False,True,True,False,Below confidence threshold
+42,test,test-0499,environmental_reporting,environmental_reporting,0.4401287052741722,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0000,environmental_reporting,document_control,0.5875779744638776,False,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0001,training_records,environmental_reporting,0.36380322231369294,False,True,True,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0002,document_control,environmental_reporting,0.6876044902543385,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0003,environmental_reporting,environmental_reporting,0.278910282574545,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0004,training_records,supplier_quality,0.3063716378697214,False,True,True,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0005,document_control,document_control,0.39637379560213837,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0006,supplier_quality,document_control,0.7131070054877069,False,False,False,False,True,False,Case record incomplete
+42,shift,shift-0007,training_records,supplier_quality,0.6907893735015385,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0008,environmental_reporting,environmental_reporting,0.5446930159434903,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0009,document_control,document_control,0.4477815538813614,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0010,document_control,environmental_reporting,0.641793756016333,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0011,document_control,document_control,0.9529849832758966,True,True,False,False,True,True,
+42,shift,shift-0012,supplier_quality,supplier_quality,0.9996497148060857,True,True,True,True,True,True,
+42,shift,shift-0013,document_control,environmental_reporting,0.5215551988458681,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0014,document_control,document_control,0.44103411970058093,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0015,environmental_reporting,supplier_quality,0.37949694334271505,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0016,training_records,document_control,0.3776854743603262,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0017,training_records,supplier_quality,0.5114529396640506,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0018,training_records,training_records,0.5329820352514855,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0019,environmental_reporting,environmental_reporting,0.7689137260878861,True,False,False,False,False,False,Unknown source; Case record incomplete
+42,shift,shift-0020,training_records,training_records,0.9908349802085414,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0021,supplier_quality,supplier_quality,0.9984740571168337,True,True,False,False,True,True,
+42,shift,shift-0022,training_records,environmental_reporting,0.7784318110917839,False,True,False,True,True,True,
+42,shift,shift-0023,training_records,environmental_reporting,0.5677677181593416,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0024,supplier_quality,document_control,0.47792050149007287,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0025,environmental_reporting,environmental_reporting,0.6550494185887046,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0026,document_control,document_control,0.9280874438206554,True,True,False,False,True,True,
+42,shift,shift-0027,supplier_quality,supplier_quality,0.8910351999809957,True,True,False,False,True,True,
+42,shift,shift-0028,document_control,document_control,0.9022088001710925,True,True,False,False,True,True,
+42,shift,shift-0029,training_records,training_records,0.5057677458362518,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0030,document_control,environmental_reporting,0.7564785845823683,False,True,False,False,False,False,Unknown source
+42,shift,shift-0031,environmental_reporting,environmental_reporting,0.32503902180405964,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0032,environmental_reporting,supplier_quality,0.7213130322807646,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0033,training_records,training_records,0.7718296340714231,True,True,False,False,True,True,
+42,shift,shift-0034,supplier_quality,environmental_reporting,0.4102707748903432,False,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0035,document_control,document_control,0.7478725154222037,True,True,False,False,True,True,
+42,shift,shift-0036,document_control,document_control,0.8073016489203455,True,True,False,False,True,True,
+42,shift,shift-0037,environmental_reporting,environmental_reporting,0.9891130233468861,True,True,False,False,False,False,Unknown source
+42,shift,shift-0038,environmental_reporting,environmental_reporting,0.9934447125822439,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0039,environmental_reporting,supplier_quality,0.5400293128626655,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0040,supplier_quality,environmental_reporting,0.9923996770281467,False,True,False,True,True,True,
+42,shift,shift-0041,environmental_reporting,environmental_reporting,0.6432492421394149,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0042,supplier_quality,environmental_reporting,0.3205121298214741,False,False,True,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0043,training_records,document_control,0.3657300866390105,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0044,supplier_quality,environmental_reporting,0.9587008337462165,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0045,supplier_quality,supplier_quality,0.9224975420724207,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0046,supplier_quality,training_records,0.9394582339512901,False,True,False,False,True,True,
+42,shift,shift-0047,environmental_reporting,supplier_quality,0.6324454389596741,False,False,True,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0048,supplier_quality,environmental_reporting,0.32503902180405964,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0049,document_control,document_control,0.5594818455205066,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0050,training_records,environmental_reporting,0.6264502819417348,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0051,training_records,supplier_quality,0.46721651574547324,False,False,True,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0052,training_records,supplier_quality,0.7213130322807646,False,True,False,True,True,True,
+42,shift,shift-0053,document_control,environmental_reporting,0.790026906323678,False,True,False,True,True,True,
+42,shift,shift-0054,training_records,training_records,0.9426370813321051,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0055,supplier_quality,supplier_quality,0.6727754780546706,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0056,document_control,environmental_reporting,0.5844160753012075,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0057,environmental_reporting,environmental_reporting,0.8628522459291924,True,True,True,True,True,True,
+42,shift,shift-0058,training_records,training_records,0.5329820352514855,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0059,document_control,document_control,0.5936887920416087,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0060,document_control,supplier_quality,0.4500972161427339,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0061,training_records,training_records,0.5329820352514855,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0062,document_control,supplier_quality,0.3063716378697214,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0063,training_records,document_control,0.47324812848690384,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0064,document_control,document_control,0.5936887920416087,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0065,document_control,supplier_quality,0.8057877634386841,False,False,False,False,True,False,Case record incomplete
+42,shift,shift-0066,document_control,training_records,0.2956890961018183,False,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0067,training_records,training_records,0.888977492682976,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0068,environmental_reporting,training_records,0.5132465095450449,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0069,document_control,environmental_reporting,0.7334180909562216,False,True,False,True,True,True,
+42,shift,shift-0070,document_control,document_control,0.7709786741399134,True,True,False,False,True,True,
+42,shift,shift-0071,supplier_quality,document_control,0.6689204872800446,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0072,document_control,supplier_quality,0.9749105317259372,False,False,False,False,True,False,Case record incomplete
+42,shift,shift-0073,document_control,document_control,0.9132463375476073,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0074,training_records,supplier_quality,0.8925102209383396,False,True,False,True,True,True,
+42,shift,shift-0075,training_records,environmental_reporting,0.6093821591820637,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0076,document_control,training_records,0.6313093143945928,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0077,environmental_reporting,supplier_quality,0.5418257982442926,False,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0078,document_control,training_records,0.5578002504240998,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0079,environmental_reporting,environmental_reporting,0.9834263695803395,True,True,True,True,True,True,
+42,shift,shift-0080,environmental_reporting,environmental_reporting,0.6549142339861981,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0081,environmental_reporting,supplier_quality,0.9861655017644064,False,False,False,False,True,False,Case record incomplete
+42,shift,shift-0082,document_control,document_control,0.5622076156825504,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0083,environmental_reporting,training_records,0.6166454233616337,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0084,environmental_reporting,environmental_reporting,0.42310195657354877,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0085,supplier_quality,supplier_quality,0.40971795513302967,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0086,document_control,document_control,0.5656115855968129,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0087,training_records,training_records,0.7884526552412118,True,True,True,True,True,True,
+42,shift,shift-0088,environmental_reporting,environmental_reporting,0.32503902180405964,True,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0089,document_control,environmental_reporting,0.8554553099959604,False,True,False,False,False,False,Unknown source
+42,shift,shift-0090,environmental_reporting,environmental_reporting,0.28873745587865524,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0091,training_records,training_records,0.8119374701726536,True,True,True,True,True,True,
+42,shift,shift-0092,supplier_quality,environmental_reporting,0.390423697789613,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0093,environmental_reporting,training_records,0.520732165740546,False,False,True,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0094,training_records,training_records,0.5484317267099597,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0095,environmental_reporting,environmental_reporting,0.7843136938115903,True,True,False,False,False,False,Unknown source
+42,shift,shift-0096,supplier_quality,supplier_quality,0.7393418976642689,True,True,False,False,True,True,
+42,shift,shift-0097,document_control,document_control,0.9720352847656647,True,True,False,False,True,True,
+42,shift,shift-0098,supplier_quality,training_records,0.44938780739007234,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0099,environmental_reporting,supplier_quality,0.5270773715553446,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0100,training_records,document_control,0.3720996685393724,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0101,document_control,environmental_reporting,0.9244690577753324,False,False,False,False,False,False,Unknown source; Case record incomplete
+42,shift,shift-0102,environmental_reporting,training_records,0.7314599530260952,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0103,document_control,supplier_quality,0.3698964804763228,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0104,document_control,document_control,0.6062140288707154,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0105,document_control,document_control,0.8062950475846639,True,True,False,False,True,True,
+42,shift,shift-0106,document_control,document_control,0.7729458692605101,True,True,False,False,True,True,
+42,shift,shift-0107,environmental_reporting,environmental_reporting,0.9020631775150444,True,True,True,True,True,True,
+42,shift,shift-0108,document_control,training_records,0.5902086408701274,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0109,supplier_quality,supplier_quality,0.4500972161427339,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0110,document_control,document_control,0.577289903698659,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0111,supplier_quality,environmental_reporting,0.5140084499078427,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0112,training_records,environmental_reporting,0.5106399328460255,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0113,supplier_quality,supplier_quality,0.37949694334271505,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0114,document_control,environmental_reporting,0.558739118488648,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0115,document_control,environmental_reporting,0.5140084499078427,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0116,training_records,supplier_quality,0.43833303303453997,False,False,True,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0117,environmental_reporting,environmental_reporting,0.8966276598767361,True,True,False,False,False,False,Unknown source
+42,shift,shift-0118,training_records,document_control,0.4506986972424913,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0119,document_control,document_control,0.9143153555960358,True,True,False,False,True,True,
+42,shift,shift-0120,document_control,document_control,0.6346271831264941,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0121,document_control,environmental_reporting,0.6297463966246168,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0122,training_records,training_records,0.5329820352514855,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0123,supplier_quality,document_control,0.7917624039240342,False,True,True,False,True,True,
+42,shift,shift-0124,environmental_reporting,environmental_reporting,0.46890788146417084,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0125,supplier_quality,training_records,0.7655814249560041,False,True,False,True,True,True,
+42,shift,shift-0126,environmental_reporting,training_records,0.5132465095450449,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0127,environmental_reporting,supplier_quality,0.9711609196173244,False,True,False,True,True,True,
+42,shift,shift-0128,document_control,document_control,0.39637379560213837,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0129,environmental_reporting,environmental_reporting,0.9457613534099247,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0130,supplier_quality,supplier_quality,0.8022662274989462,True,True,False,False,True,True,
+42,shift,shift-0131,document_control,document_control,0.9460174616143464,True,True,False,False,True,True,
+42,shift,shift-0132,training_records,training_records,0.9758566340932249,True,True,True,True,True,True,
+42,shift,shift-0133,document_control,supplier_quality,0.4440259762402559,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0134,environmental_reporting,environmental_reporting,0.6936246906761286,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0135,training_records,training_records,0.4595298543410082,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0136,environmental_reporting,environmental_reporting,0.4102707748903432,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0137,training_records,training_records,0.44938780739007234,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0138,training_records,environmental_reporting,0.4056146345140827,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0139,supplier_quality,supplier_quality,0.4440259762402559,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0140,supplier_quality,training_records,0.6554794411225605,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0141,training_records,environmental_reporting,0.6384122955122465,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0142,environmental_reporting,environmental_reporting,0.444732788272878,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0143,document_control,document_control,0.5685107369111965,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0144,training_records,environmental_reporting,0.7234832093369176,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0145,training_records,training_records,0.9060552022966467,True,True,False,False,True,True,
+42,shift,shift-0146,document_control,training_records,0.5133196073738531,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0147,training_records,training_records,0.6554794411225605,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0148,environmental_reporting,environmental_reporting,0.9368561553759922,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0149,training_records,supplier_quality,0.44027737360143876,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0150,document_control,environmental_reporting,0.408328299832554,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0151,environmental_reporting,environmental_reporting,0.7334180909562216,True,True,True,True,True,True,
+42,shift,shift-0152,document_control,training_records,0.9744032592127497,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0153,document_control,document_control,0.6230684798683407,True,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0154,document_control,document_control,0.6131212735338699,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0155,supplier_quality,environmental_reporting,0.7878705012031141,False,True,False,True,True,True,
+42,shift,shift-0156,supplier_quality,supplier_quality,0.4390777180327366,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0157,training_records,training_records,0.9724866267398006,True,True,True,True,True,True,
+42,shift,shift-0158,document_control,supplier_quality,0.9255324543713016,False,True,False,True,True,True,
+42,shift,shift-0159,document_control,supplier_quality,0.6214922379451175,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0160,training_records,environmental_reporting,0.5106399328460255,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0161,training_records,document_control,0.9394481272998271,False,True,False,False,False,False,Unknown source
+42,shift,shift-0162,supplier_quality,environmental_reporting,0.44039784592183334,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0163,environmental_reporting,supplier_quality,0.40366893799905645,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0164,document_control,supplier_quality,0.3063716378697214,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0165,environmental_reporting,environmental_reporting,0.40353678708242074,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0166,supplier_quality,supplier_quality,0.46295315242240154,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0167,supplier_quality,supplier_quality,0.6727754780546706,True,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0168,environmental_reporting,supplier_quality,0.4263334708193757,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0169,document_control,document_control,0.5170282786623547,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0170,training_records,training_records,0.7586417167055378,True,True,False,False,False,False,Unknown source
+42,shift,shift-0171,training_records,training_records,0.924958077976031,True,True,True,True,True,True,
+42,shift,shift-0172,supplier_quality,supplier_quality,0.46721651574547324,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0173,supplier_quality,supplier_quality,0.765555314181835,True,True,True,True,True,True,
+42,shift,shift-0174,supplier_quality,training_records,0.4814090699505464,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0175,supplier_quality,environmental_reporting,0.4387314185142283,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0176,training_records,training_records,0.9162828665895244,True,True,True,True,True,True,
+42,shift,shift-0177,environmental_reporting,environmental_reporting,0.7083673430365246,True,True,True,True,True,True,
+42,shift,shift-0178,document_control,training_records,0.4892163637926407,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0179,supplier_quality,supplier_quality,0.7926188019098699,True,True,True,True,True,True,
+42,shift,shift-0180,environmental_reporting,environmental_reporting,0.7784318110917839,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0181,document_control,document_control,0.8840507120320465,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0182,environmental_reporting,document_control,0.9280874438206554,False,False,False,False,True,False,Case record incomplete
+42,shift,shift-0183,environmental_reporting,training_records,0.5132465095450449,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0184,document_control,training_records,0.707210069383971,False,True,False,True,True,True,
+42,shift,shift-0185,environmental_reporting,training_records,0.46301096032647954,False,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0186,environmental_reporting,environmental_reporting,0.6904504784575054,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0187,training_records,supplier_quality,0.4265801218206252,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0188,environmental_reporting,environmental_reporting,0.7783889114670746,True,True,True,True,True,True,
+42,shift,shift-0189,document_control,supplier_quality,0.4838064765643389,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0190,supplier_quality,training_records,0.7070874292684536,False,True,False,True,True,True,
+42,shift,shift-0191,supplier_quality,training_records,0.8119374701726536,False,True,False,True,True,True,
+42,shift,shift-0192,supplier_quality,supplier_quality,0.4736385010184958,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0193,document_control,document_control,0.42129878562850936,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0194,document_control,document_control,0.7904752720639373,True,True,False,False,True,True,
+42,shift,shift-0195,training_records,environmental_reporting,0.3471483929772887,False,True,True,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0196,supplier_quality,environmental_reporting,0.278910282574545,False,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0197,training_records,training_records,0.5159719081058944,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0198,environmental_reporting,supplier_quality,0.7004830648864347,False,True,False,False,True,True,
+42,shift,shift-0199,document_control,supplier_quality,0.679545032942821,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0200,training_records,training_records,0.8772212013482499,True,True,False,False,False,False,Unknown source
+42,shift,shift-0201,training_records,environmental_reporting,0.8527869506959047,False,True,False,True,True,True,
+42,shift,shift-0202,document_control,training_records,0.41203752098477386,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0203,environmental_reporting,supplier_quality,0.6392929262503737,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0204,training_records,training_records,0.8572619694967818,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0205,supplier_quality,supplier_quality,0.9507760826386527,True,True,False,False,True,True,
+42,shift,shift-0206,supplier_quality,supplier_quality,0.9763787059307524,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0207,document_control,document_control,0.9886219272896959,True,True,False,False,False,False,Unknown source
+42,shift,shift-0208,supplier_quality,document_control,0.8940046236258767,False,True,True,False,True,True,
+42,shift,shift-0209,training_records,environmental_reporting,0.8772312367626723,False,True,False,True,True,True,
+42,shift,shift-0210,training_records,training_records,0.9327203947144972,True,True,True,True,True,True,
+42,shift,shift-0211,document_control,supplier_quality,0.5412010862096887,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0212,document_control,environmental_reporting,0.5717966000422332,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0213,supplier_quality,environmental_reporting,0.39720176098968485,False,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0214,environmental_reporting,environmental_reporting,0.810095404201634,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0215,supplier_quality,supplier_quality,0.6868096239488327,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0216,document_control,document_control,0.9481497200223868,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0217,training_records,training_records,0.8726031047377417,True,True,False,False,True,True,
+42,shift,shift-0218,supplier_quality,supplier_quality,0.6727754780546706,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0219,supplier_quality,supplier_quality,0.9711609196173244,True,True,True,True,True,True,
+42,shift,shift-0220,supplier_quality,supplier_quality,0.9850620798635025,True,True,True,True,True,True,
+42,shift,shift-0221,environmental_reporting,training_records,0.4595298543410082,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0222,training_records,training_records,0.4042943778418454,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0223,document_control,document_control,0.7615404030678512,True,True,False,False,True,True,
+42,shift,shift-0224,supplier_quality,supplier_quality,0.41705710809845636,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0225,supplier_quality,document_control,0.4506986972424913,False,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0226,training_records,training_records,0.8276459428334857,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0227,environmental_reporting,environmental_reporting,0.8611362966524179,True,False,False,False,False,False,Unknown source; Case record incomplete
+42,shift,shift-0228,document_control,environmental_reporting,0.37517154857657975,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0229,supplier_quality,supplier_quality,0.3063716378697214,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0230,training_records,environmental_reporting,0.4056146345140827,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0231,document_control,document_control,0.5129749665371052,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0232,training_records,training_records,0.794869716972009,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0233,supplier_quality,supplier_quality,0.41705710809845636,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0234,training_records,environmental_reporting,0.9462162013258996,False,True,False,True,True,True,
+42,shift,shift-0235,training_records,supplier_quality,0.6489016688897333,False,True,True,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0236,supplier_quality,environmental_reporting,0.5140084499078427,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0237,supplier_quality,supplier_quality,0.5296471344066661,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0238,training_records,training_records,0.7569022756194114,True,True,False,False,True,True,
+42,shift,shift-0239,supplier_quality,supplier_quality,0.8549957809451455,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0240,environmental_reporting,environmental_reporting,0.9896931678737065,True,True,True,True,True,True,
+42,shift,shift-0241,supplier_quality,supplier_quality,0.9689681835704009,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0242,environmental_reporting,environmental_reporting,0.6751959180511781,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0243,supplier_quality,training_records,0.9328352219770872,False,True,False,False,True,True,
+42,shift,shift-0244,environmental_reporting,environmental_reporting,0.5521948429770412,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0245,supplier_quality,environmental_reporting,0.5677677181593416,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0246,document_control,document_control,0.5767251686704349,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0247,environmental_reporting,environmental_reporting,0.5602532254647052,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0248,supplier_quality,supplier_quality,0.5238027396126436,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0249,document_control,supplier_quality,0.7894867660866793,False,True,False,True,True,True,
+42,shift,shift-0250,environmental_reporting,training_records,0.9328352219770872,False,True,False,True,True,True,
+42,shift,shift-0251,document_control,environmental_reporting,0.33410180378421506,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0252,supplier_quality,environmental_reporting,0.278910282574545,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0253,document_control,supplier_quality,0.4250684600748858,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0254,training_records,supplier_quality,0.8389227848128451,False,True,True,False,True,True,
+42,shift,shift-0255,environmental_reporting,environmental_reporting,0.9989871425110668,True,True,True,True,True,True,
+42,shift,shift-0256,supplier_quality,supplier_quality,0.9991826273311324,True,True,True,True,True,True,
+42,shift,shift-0257,training_records,environmental_reporting,0.6507759253632637,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0258,document_control,document_control,0.9533882508118027,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0259,supplier_quality,supplier_quality,0.5856804779566404,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0260,environmental_reporting,environmental_reporting,0.810095404201634,True,True,True,True,True,True,
+42,shift,shift-0261,environmental_reporting,supplier_quality,0.9533862032923432,False,False,False,False,True,False,Case record incomplete
+42,shift,shift-0262,environmental_reporting,environmental_reporting,0.8648023867626319,True,True,False,False,False,False,Unknown source
+42,shift,shift-0263,environmental_reporting,training_records,0.43919451738107584,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0264,document_control,document_control,0.8920791655154893,True,True,False,False,False,False,Unknown source
+42,shift,shift-0265,training_records,environmental_reporting,0.7105471198612968,False,True,False,True,True,True,
+42,shift,shift-0266,training_records,environmental_reporting,0.963461072385153,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0267,supplier_quality,supplier_quality,0.3698964804763228,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0268,document_control,document_control,0.40452248900697496,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0269,supplier_quality,training_records,0.8143421910164388,False,True,False,False,True,True,
+42,shift,shift-0270,document_control,environmental_reporting,0.39972804480742063,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0271,document_control,document_control,0.7846963169024926,True,False,False,False,False,False,Unknown source; Case record incomplete
+42,shift,shift-0272,training_records,environmental_reporting,0.4401287052741722,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0273,supplier_quality,environmental_reporting,0.6410198000185919,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0274,document_control,document_control,0.9024196033002865,True,False,False,False,False,False,Unknown source; Case record incomplete
+42,shift,shift-0275,environmental_reporting,supplier_quality,0.6618353774131143,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0276,environmental_reporting,environmental_reporting,0.7505306929596299,True,True,True,True,True,True,
+42,shift,shift-0277,document_control,environmental_reporting,0.31329939169854043,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0278,environmental_reporting,environmental_reporting,0.9891128559344802,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0279,document_control,supplier_quality,0.3637660421383103,False,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0280,supplier_quality,supplier_quality,0.6843610529092875,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0281,document_control,environmental_reporting,0.32503902180405964,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0282,environmental_reporting,environmental_reporting,0.8334548962219088,True,True,False,False,False,False,Unknown source
+42,shift,shift-0283,document_control,training_records,0.5391918296326415,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0284,environmental_reporting,environmental_reporting,0.4607917100982551,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0285,training_records,training_records,0.520732165740546,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0286,document_control,document_control,0.5926089779541206,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0287,document_control,document_control,0.71649020555901,True,True,False,False,True,True,
+42,shift,shift-0288,document_control,document_control,0.5019962073202074,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0289,training_records,training_records,0.6554794411225605,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0290,supplier_quality,document_control,0.49302176639808526,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0291,document_control,document_control,0.5656115855968129,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0292,supplier_quality,supplier_quality,0.6843610529092875,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0293,training_records,supplier_quality,0.8556091343694286,False,True,False,False,True,True,
+42,shift,shift-0294,supplier_quality,supplier_quality,0.5708688111642556,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0295,training_records,document_control,0.8324787837921113,False,True,True,False,True,True,
+42,shift,shift-0296,document_control,environmental_reporting,0.9380588129169528,False,True,False,False,False,False,Unknown source
+42,shift,shift-0297,environmental_reporting,document_control,0.7846963169024926,False,True,False,False,True,True,
+42,shift,shift-0298,environmental_reporting,training_records,0.5581194131744754,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0299,environmental_reporting,environmental_reporting,0.9757537873209563,True,True,False,False,False,False,Unknown source
+42,shift,shift-0300,supplier_quality,supplier_quality,0.49612758282300784,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0301,document_control,document_control,0.41330288945510973,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0302,document_control,environmental_reporting,0.8651396481808733,False,True,False,True,True,True,
+42,shift,shift-0303,supplier_quality,environmental_reporting,0.7162598025760493,False,True,False,False,False,False,Unknown source
+42,shift,shift-0304,document_control,supplier_quality,0.5877377438520772,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0305,supplier_quality,supplier_quality,0.40610198175975376,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0306,document_control,document_control,0.7979605474754731,True,True,False,False,True,True,
+42,shift,shift-0307,document_control,document_control,0.8816223662185676,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0308,supplier_quality,supplier_quality,0.46295315242240154,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0309,environmental_reporting,environmental_reporting,0.3205121298214741,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0310,training_records,document_control,0.874844717403123,False,False,True,False,True,False,Case record incomplete
+42,shift,shift-0311,environmental_reporting,environmental_reporting,0.9916074794526221,True,True,True,True,True,True,
+42,shift,shift-0312,environmental_reporting,environmental_reporting,0.9662604980162219,True,True,True,True,True,True,
+42,shift,shift-0313,supplier_quality,training_records,0.7049467810030007,False,True,False,True,True,True,
+42,shift,shift-0314,environmental_reporting,environmental_reporting,0.9213759293686183,True,True,False,False,False,False,Unknown source
+42,shift,shift-0315,document_control,document_control,0.9981910266309386,True,True,False,False,True,True,
+42,shift,shift-0316,supplier_quality,environmental_reporting,0.6221513795673743,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0317,supplier_quality,environmental_reporting,0.4412274147850777,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0318,supplier_quality,environmental_reporting,0.921774734061494,False,True,False,True,True,True,
+42,shift,shift-0319,environmental_reporting,environmental_reporting,0.7037526331563853,True,True,True,True,True,True,
+42,shift,shift-0320,supplier_quality,supplier_quality,0.9198098766671642,True,True,False,False,True,True,
+42,shift,shift-0321,training_records,training_records,0.5578002504240998,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0322,training_records,training_records,0.5133196073738531,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0323,training_records,training_records,0.784906057369828,True,True,True,True,True,True,
+42,shift,shift-0324,environmental_reporting,training_records,0.598034433093652,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0325,supplier_quality,environmental_reporting,0.8812791494713687,False,True,False,True,True,True,
+42,shift,shift-0326,environmental_reporting,environmental_reporting,0.5677677181593416,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0327,training_records,environmental_reporting,0.810095404201634,False,True,False,True,True,True,
+42,shift,shift-0328,supplier_quality,environmental_reporting,0.32503902180405964,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0329,training_records,supplier_quality,0.6684607916475809,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0330,training_records,document_control,0.8062950475846639,False,True,True,False,True,True,
+42,shift,shift-0331,training_records,training_records,0.5458446007589632,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0332,environmental_reporting,environmental_reporting,0.7783889114670746,True,True,True,True,True,True,
+42,shift,shift-0333,supplier_quality,supplier_quality,0.7895121762308073,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0334,document_control,environmental_reporting,0.6738793815672302,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0335,environmental_reporting,environmental_reporting,0.39972804480742063,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0336,supplier_quality,supplier_quality,0.9886755283468874,True,True,False,False,True,True,
+42,shift,shift-0337,document_control,document_control,0.8840507120320465,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0338,supplier_quality,supplier_quality,0.7765912782617299,True,True,True,True,True,True,
+42,shift,shift-0339,document_control,document_control,0.7048551031510324,True,True,False,False,True,True,
+42,shift,shift-0340,supplier_quality,supplier_quality,0.9275225121769988,True,True,False,False,True,True,
+42,shift,shift-0341,supplier_quality,supplier_quality,0.8848909146890325,True,True,False,False,True,True,
+42,shift,shift-0342,environmental_reporting,environmental_reporting,0.9681600348647925,True,True,True,True,True,True,
+42,shift,shift-0343,supplier_quality,supplier_quality,0.5568209492843491,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0344,document_control,document_control,0.5015162190122577,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0345,environmental_reporting,environmental_reporting,0.9929555932072861,True,True,True,True,True,True,
+42,shift,shift-0346,training_records,training_records,0.4814090699505464,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0347,supplier_quality,document_control,0.7559356016689878,False,True,False,False,True,True,
+42,shift,shift-0348,training_records,document_control,0.7103535391712826,False,True,True,False,True,True,
+42,shift,shift-0349,environmental_reporting,supplier_quality,0.4736385010184958,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0350,document_control,document_control,0.4887148917425625,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0351,environmental_reporting,environmental_reporting,0.28873745587865524,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0352,supplier_quality,supplier_quality,0.8990003883219819,True,True,False,False,True,True,
+42,shift,shift-0353,supplier_quality,supplier_quality,0.9917556911960819,True,True,True,True,True,True,
+42,shift,shift-0354,document_control,document_control,0.7559356016689878,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0355,training_records,document_control,0.8880088144703964,False,True,False,False,True,True,
+42,shift,shift-0356,supplier_quality,supplier_quality,0.6388726026682845,True,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0357,document_control,document_control,0.9584113946355571,True,True,False,False,True,True,
+42,shift,shift-0358,training_records,supplier_quality,0.6907893735015385,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0359,supplier_quality,supplier_quality,0.9691793693445919,True,False,False,False,False,False,Unknown source; Case record incomplete
+42,shift,shift-0360,environmental_reporting,training_records,0.3845069548781661,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0361,document_control,supplier_quality,0.3063716378697214,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0362,document_control,document_control,0.9243489225384218,True,True,False,False,True,True,
+42,shift,shift-0363,supplier_quality,environmental_reporting,0.8134238238787481,False,True,False,True,True,True,
+42,shift,shift-0364,environmental_reporting,environmental_reporting,0.6297463966246168,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0365,environmental_reporting,training_records,0.7080679699420831,False,True,False,True,True,True,
+42,shift,shift-0366,document_control,document_control,0.8203427173547976,True,True,False,False,True,True,
+42,shift,shift-0367,document_control,supplier_quality,0.5792099741673065,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0368,document_control,supplier_quality,0.4250684600748858,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0369,supplier_quality,training_records,0.5581194131744754,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0370,environmental_reporting,document_control,0.7637209774212919,False,True,True,False,True,True,
+42,shift,shift-0371,supplier_quality,supplier_quality,0.9886115048898294,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0372,document_control,document_control,0.6275587495015276,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0373,training_records,training_records,0.6100752974179472,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0374,document_control,document_control,0.9405930244364139,True,True,False,False,True,True,
+42,shift,shift-0375,document_control,document_control,0.47792050149007287,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0376,environmental_reporting,supplier_quality,0.5319164937114372,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0377,supplier_quality,supplier_quality,0.8807779698281031,True,True,False,False,False,False,Unknown source
+42,shift,shift-0378,document_control,document_control,0.7103535391712826,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0379,document_control,supplier_quality,0.41705710809845636,False,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0380,supplier_quality,environmental_reporting,0.32503902180405964,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0381,supplier_quality,environmental_reporting,0.45711751065363987,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0382,document_control,supplier_quality,0.5593322374189275,False,False,False,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0383,supplier_quality,environmental_reporting,0.408328299832554,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0384,training_records,training_records,0.6711014465665065,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0385,document_control,document_control,0.6275587495015276,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0386,supplier_quality,environmental_reporting,0.6549142339861981,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0387,environmental_reporting,environmental_reporting,0.5651534316016137,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0388,environmental_reporting,environmental_reporting,0.9007321678514503,True,True,True,True,True,True,
+42,shift,shift-0389,document_control,document_control,0.5936887920416087,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0390,supplier_quality,supplier_quality,0.640081449312733,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0391,environmental_reporting,supplier_quality,0.5233615214599132,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0392,supplier_quality,environmental_reporting,0.8305886035752208,False,True,False,True,True,True,
+42,shift,shift-0393,environmental_reporting,environmental_reporting,0.8202553720419412,True,False,False,False,False,False,Unknown source; Case record incomplete
+42,shift,shift-0394,document_control,document_control,0.8988051412937424,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0395,environmental_reporting,supplier_quality,0.94012622893155,False,True,True,False,True,True,
+42,shift,shift-0396,environmental_reporting,environmental_reporting,0.278910282574545,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0397,training_records,supplier_quality,0.607410597756311,False,False,True,False,False,False,Unknown source; Case record incomplete; Below confidence threshold
+42,shift,shift-0398,training_records,document_control,0.5019962073202074,False,True,True,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0399,training_records,document_control,0.7826695111055979,False,False,False,False,True,False,Case record incomplete
+42,shift,shift-0400,supplier_quality,training_records,0.9601739367011989,False,True,False,False,True,True,
+42,shift,shift-0401,training_records,environmental_reporting,0.9007321678514503,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0402,training_records,supplier_quality,0.9717088565367954,False,True,True,False,True,True,
+42,shift,shift-0403,training_records,training_records,0.4042943778418454,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0404,supplier_quality,supplier_quality,0.4440259762402559,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0405,supplier_quality,document_control,0.4509768275654343,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0406,training_records,training_records,0.8276601601146949,True,True,False,False,False,False,Unknown source
+42,shift,shift-0407,supplier_quality,training_records,0.7100965663269209,False,True,False,True,True,True,
+42,shift,shift-0408,supplier_quality,supplier_quality,0.8162869207255983,True,True,False,False,True,True,
+42,shift,shift-0409,environmental_reporting,environmental_reporting,0.8481248222408748,True,True,True,True,True,True,
+42,shift,shift-0410,document_control,environmental_reporting,0.4456594817514575,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0411,environmental_reporting,environmental_reporting,0.5719627156286549,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0412,supplier_quality,supplier_quality,0.7111080584831277,True,True,False,False,False,False,Unknown source
+42,shift,shift-0413,document_control,document_control,0.5936887920416087,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0414,environmental_reporting,supplier_quality,0.5418257982442926,False,False,True,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0415,document_control,supplier_quality,0.6261228751874445,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0416,environmental_reporting,environmental_reporting,0.8417279534645946,True,True,False,False,False,False,Unknown source
+42,shift,shift-0417,training_records,training_records,0.8246562240065557,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0418,training_records,supplier_quality,0.4440259762402559,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0419,environmental_reporting,training_records,0.5341672929920426,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0420,supplier_quality,supplier_quality,0.9691793693445919,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0421,environmental_reporting,document_control,0.6513408320034034,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0422,environmental_reporting,environmental_reporting,0.9396863902696764,True,True,True,True,True,True,
+42,shift,shift-0423,document_control,training_records,0.9175679404974075,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0424,supplier_quality,supplier_quality,0.6545940144244506,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0425,training_records,training_records,0.492856667408245,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0426,document_control,document_control,0.7826695111055979,True,True,False,False,True,True,
+42,shift,shift-0427,document_control,document_control,0.4725986258183884,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0428,training_records,supplier_quality,0.5877377438520772,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0429,supplier_quality,supplier_quality,0.6843610529092875,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0430,document_control,document_control,0.7963686452298488,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0431,document_control,environmental_reporting,0.7700213391526257,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0432,training_records,environmental_reporting,0.5947447369928816,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0433,supplier_quality,supplier_quality,0.9649154069400657,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0434,training_records,training_records,0.9751268379255865,True,False,False,False,False,False,Unknown source; Case record incomplete
+42,shift,shift-0435,supplier_quality,environmental_reporting,0.8269571408200646,False,True,False,False,False,False,Unknown source
+42,shift,shift-0436,environmental_reporting,environmental_reporting,0.9536384444336964,True,True,True,True,True,True,
+42,shift,shift-0437,environmental_reporting,supplier_quality,0.98256959344297,False,False,False,False,True,False,Case record incomplete
+42,shift,shift-0438,environmental_reporting,environmental_reporting,0.6612430395802508,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0439,supplier_quality,document_control,0.4608459892455887,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0440,supplier_quality,document_control,0.7939592139944341,False,True,False,False,False,False,Unknown source
+42,shift,shift-0441,training_records,training_records,0.9724866267398006,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0442,supplier_quality,environmental_reporting,0.4561415286896226,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0443,supplier_quality,environmental_reporting,0.3205121298214741,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0444,document_control,training_records,0.27079930446437644,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0445,supplier_quality,supplier_quality,0.7528016648450708,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0446,training_records,environmental_reporting,0.5802853644604778,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0447,environmental_reporting,supplier_quality,0.4838064765643389,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0448,environmental_reporting,environmental_reporting,0.6410198000185919,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0449,document_control,document_control,0.3657300866390105,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0450,supplier_quality,document_control,0.5767251686704349,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0451,document_control,supplier_quality,0.36917951710550284,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0452,training_records,training_records,0.7212698398096131,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0453,supplier_quality,training_records,0.642275112369466,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0454,document_control,document_control,0.7559356016689878,True,True,False,False,True,True,
+42,shift,shift-0455,document_control,document_control,0.6038763584452155,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0456,supplier_quality,supplier_quality,0.9615533592706967,True,True,True,True,True,True,
+42,shift,shift-0457,document_control,document_control,0.7219760990013504,True,True,False,False,True,True,
+42,shift,shift-0458,supplier_quality,environmental_reporting,0.5304988657133255,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0459,supplier_quality,document_control,0.6033093400146634,False,False,True,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0460,environmental_reporting,training_records,0.5605004391051361,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0461,environmental_reporting,environmental_reporting,0.28873745587865524,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0462,document_control,document_control,0.8135291895255892,True,True,False,False,True,True,
+42,shift,shift-0463,document_control,environmental_reporting,0.7426772103453363,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0464,supplier_quality,supplier_quality,0.5568209492843491,True,False,True,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0465,training_records,document_control,0.7103535391712826,False,True,True,False,True,True,
+42,shift,shift-0466,document_control,document_control,0.7930470653911935,True,True,False,False,True,True,
+42,shift,shift-0467,training_records,training_records,0.8596275127876046,True,True,True,True,True,True,
+42,shift,shift-0468,training_records,document_control,0.5685107369111965,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0469,environmental_reporting,environmental_reporting,0.9020631775150444,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0470,environmental_reporting,environmental_reporting,0.7015028806832514,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0471,environmental_reporting,supplier_quality,0.3063716378697214,False,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0472,training_records,supplier_quality,0.8057877634386841,False,True,True,False,True,True,
+42,shift,shift-0473,supplier_quality,document_control,0.5823093790880387,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0474,environmental_reporting,supplier_quality,0.5308540212935465,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0475,document_control,environmental_reporting,0.5140084499078427,False,True,False,True,True,False,Below confidence threshold
+42,shift,shift-0476,environmental_reporting,environmental_reporting,0.7472014111857229,True,False,True,True,True,False,Case record incomplete
+42,shift,shift-0477,document_control,document_control,0.5015162190122577,True,True,False,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0478,supplier_quality,supplier_quality,0.7004743840841655,True,False,False,False,True,False,Case record incomplete
+42,shift,shift-0479,document_control,supplier_quality,0.8462606236273125,False,True,False,True,True,True,
+42,shift,shift-0480,document_control,document_control,0.6258919826074087,True,False,False,False,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0481,supplier_quality,supplier_quality,0.9988849960689298,True,True,True,True,True,True,
+42,shift,shift-0482,document_control,environmental_reporting,0.8349206305013113,False,True,False,True,True,True,
+42,shift,shift-0483,document_control,supplier_quality,0.6850878548604807,False,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0484,environmental_reporting,environmental_reporting,0.5354690193099927,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0485,environmental_reporting,environmental_reporting,0.49824969240465616,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0486,environmental_reporting,supplier_quality,0.8034245283703634,False,False,False,True,True,False,Case record incomplete
+42,shift,shift-0487,document_control,document_control,0.5145220233784482,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0488,supplier_quality,supplier_quality,0.7111080584831277,True,True,True,True,True,True,
+42,shift,shift-0489,document_control,supplier_quality,0.46420429302564814,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0490,training_records,training_records,0.4042943778418454,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0491,environmental_reporting,training_records,0.520732165740546,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0492,supplier_quality,environmental_reporting,0.43999693478652485,False,True,True,False,False,False,Unknown source; Below confidence threshold
+42,shift,shift-0493,environmental_reporting,supplier_quality,0.5993664427598216,False,True,True,False,True,False,Below confidence threshold
+42,shift,shift-0494,document_control,supplier_quality,0.493728685536491,False,False,False,True,True,False,Case record incomplete; Below confidence threshold
+42,shift,shift-0495,environmental_reporting,environmental_reporting,0.9298817621977855,True,True,True,True,True,True,
+42,shift,shift-0496,environmental_reporting,environmental_reporting,0.5670623896852561,True,True,True,True,True,False,Below confidence threshold
+42,shift,shift-0497,document_control,environmental_reporting,0.9925038289598863,False,True,False,True,True,True,
+42,shift,shift-0498,document_control,document_control,0.5986938375823094,True,True,False,False,True,False,Below confidence threshold
+42,shift,shift-0499,environmental_reporting,environmental_reporting,0.7783889114670746,True,True,False,False,False,False,Unknown source

@@ -1,0 +1,25 @@
+policy,variant,expected_supported,predicted_supported,errors
+QHSE-01,valid,True,True,
+QHSE-01,wrong_category,False,False,Source does not support predicted category
+QHSE-01,invented,False,False,Unknown source
+QHSE-01,archived,False,False,Archived source; Action not supported verbatim
+QHSE-01,altered_action,False,False,Action not supported verbatim
+QHSE-01,not_retrieved,False,False,Source not retrieved
+QHSE-02,valid,True,True,
+QHSE-02,wrong_category,False,False,Source does not support predicted category
+QHSE-02,invented,False,False,Unknown source
+QHSE-02,archived,False,False,Archived source; Source does not support predicted category; Action not supported verbatim
+QHSE-02,altered_action,False,False,Action not supported verbatim
+QHSE-02,not_retrieved,False,False,Source not retrieved
+QHSE-03,valid,True,True,
+QHSE-03,wrong_category,False,False,Source does not support predicted category
+QHSE-03,invented,False,False,Unknown source
+QHSE-03,archived,False,False,Archived source; Source does not support predicted category; Action not supported verbatim
+QHSE-03,altered_action,False,False,Action not supported verbatim
+QHSE-03,not_retrieved,False,False,Source not retrieved
+QHSE-04,valid,True,True,
+QHSE-04,wrong_category,False,False,Source does not support predicted category
+QHSE-04,invented,False,False,Unknown source
+QHSE-04,archived,False,False,Archived source; Source does not support predicted category; Action not supported verbatim
+QHSE-04,altered_action,False,False,Action not supported verbatim
+QHSE-04,not_retrieved,False,False,Source not retrieved

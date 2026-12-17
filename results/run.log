@@ -1,0 +1,22 @@
+ seed split  calibrated  temperature  accuracy    nll  brier    ece
+   42  test       False       1.0252     0.794 0.5663 0.2971 0.0469
+   42  test        True       1.0252     0.794 0.5680 0.2979 0.0526
+   42 shift       False       1.0252     0.536 1.2060 0.6309 0.1425
+   42 shift        True       1.0252     0.536 1.1965 0.6285 0.1367
+   73  test       False       1.0833     0.792 0.5927 0.3176 0.0594
+   73  test        True       1.0833     0.792 0.5927 0.3184 0.0610
+   73 shift       False       1.0833     0.536 1.2464 0.6160 0.1738
+   73 shift        True       1.0833     0.536 1.2079 0.6082 0.1555
+ seed split              policy   n  review_ready  coverage  accuracy_when_emitted  supported_when_emitted  correct_and_emitted  top1_retrieval_accuracy
+   42  test          model_only 500           500     1.000                 0.7940                     NaN                0.794                    0.500
+   42  test model_plus_top1_rag 500           500     1.000                 0.7940                   0.566                0.794                    0.500
+   42  test  verified_selective 500           272     0.544                 0.9338                   1.000                0.508                    0.500
+   42 shift          model_only 500           500     1.000                 0.5360                     NaN                0.536                    0.310
+   42 shift model_plus_top1_rag 500           500     1.000                 0.5360                   0.458                0.536                    0.310
+   42 shift  verified_selective 500           133     0.266                 0.6165                   1.000                0.164                    0.310
+   73  test          model_only 500           500     1.000                 0.7920                     NaN                0.792                    0.528
+   73  test model_plus_top1_rag 500           500     1.000                 0.7920                   0.570                0.792                    0.528
+   73  test  verified_selective 500           285     0.570                 0.8877                   1.000                0.506                    0.528
+   73 shift          model_only 500           500     1.000                 0.5360                     NaN                0.536                    0.364
+   73 shift model_plus_top1_rag 500           500     1.000                 0.5360                   0.460                0.536                    0.364
+   73 shift  verified_selective 500           167     0.334                 0.7066                   1.000                0.236                    0.364

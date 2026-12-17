@@ -1,0 +1,501 @@
+case_id,revision_gaps,training_gaps,supplier_gaps,reporting_gaps,narrative,complete,target
+test-0000,7,2,9,1,missing supplier inspection record (9 observations); outdated procedure revision (7 observations),True,supplier_quality
+test-0001,0,0,1,7,incomplete environmental reporting register (7 observations); missing supplier inspection record (1 observations),True,environmental_reporting
+test-0002,1,0,0,9,incomplete environmental reporting register (9 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0003,0,1,2,3,incomplete environmental reporting register (3 observations); missing supplier inspection record (2 observations),False,environmental_reporting
+test-0004,1,1,6,2,missing supplier inspection record (6 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0005,1,1,0,1,outdated procedure revision (1 observations); missing training attendance record (1 observations),False,environmental_reporting
+test-0006,2,1,1,1,outdated procedure revision (2 observations); missing training attendance record (1 observations),True,document_control
+test-0007,6,1,3,0,outdated procedure revision (6 observations); missing supplier inspection record (3 observations),True,document_control
+test-0008,8,1,0,1,outdated procedure revision (8 observations); missing training attendance record (1 observations),True,document_control
+test-0009,1,2,1,1,missing training attendance record (2 observations); outdated procedure revision (1 observations),False,training_records
+test-0010,7,0,0,1,outdated procedure revision (7 observations); incomplete environmental reporting register (1 observations),True,document_control
+test-0011,5,0,1,2,outdated procedure revision (5 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0012,1,5,0,0,missing training attendance record (5 observations); outdated procedure revision (1 observations),True,training_records
+test-0013,3,4,2,2,missing training attendance record (4 observations); outdated procedure revision (3 observations),True,training_records
+test-0014,1,1,4,0,missing supplier inspection record (4 observations); outdated procedure revision (1 observations),True,supplier_quality
+test-0015,1,6,2,2,missing training attendance record (6 observations); missing supplier inspection record (2 observations),False,training_records
+test-0016,8,1,2,1,outdated procedure revision (8 observations); missing supplier inspection record (2 observations),True,document_control
+test-0017,3,3,3,1,outdated procedure revision (3 observations); missing training attendance record (3 observations),True,document_control
+test-0018,0,2,10,3,missing supplier inspection record (10 observations); incomplete environmental reporting register (3 observations),False,supplier_quality
+test-0019,1,1,3,3,missing supplier inspection record (3 observations); incomplete environmental reporting register (3 observations),True,environmental_reporting
+test-0020,3,5,1,1,missing training attendance record (5 observations); outdated procedure revision (3 observations),False,training_records
+test-0021,1,1,3,5,incomplete environmental reporting register (5 observations); missing supplier inspection record (3 observations),True,environmental_reporting
+test-0022,4,1,1,1,outdated procedure revision (4 observations); missing training attendance record (1 observations),True,document_control
+test-0023,1,2,2,2,missing training attendance record (2 observations); missing supplier inspection record (2 observations),True,document_control
+test-0024,1,4,1,2,missing training attendance record (4 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0025,0,6,0,3,missing training attendance record (6 observations); incomplete environmental reporting register (3 observations),True,training_records
+test-0026,2,1,0,6,incomplete environmental reporting register (6 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0027,1,5,3,2,missing training attendance record (5 observations); missing supplier inspection record (3 observations),True,training_records
+test-0028,1,1,0,2,incomplete environmental reporting register (2 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0029,2,5,0,1,missing training attendance record (5 observations); outdated procedure revision (2 observations),True,training_records
+test-0030,2,0,4,0,missing supplier inspection record (4 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0031,0,4,6,3,missing supplier inspection record (6 observations); missing training attendance record (4 observations),True,supplier_quality
+test-0032,0,1,1,1,missing training attendance record (1 observations); missing supplier inspection record (1 observations),True,environmental_reporting
+test-0033,0,6,4,1,missing training attendance record (6 observations); missing supplier inspection record (4 observations),True,training_records
+test-0034,5,2,0,2,outdated procedure revision (5 observations); missing training attendance record (2 observations),True,training_records
+test-0035,1,5,2,5,missing training attendance record (5 observations); incomplete environmental reporting register (5 observations),True,training_records
+test-0036,3,2,2,4,incomplete environmental reporting register (4 observations); outdated procedure revision (3 observations),True,environmental_reporting
+test-0037,4,4,5,0,missing supplier inspection record (5 observations); outdated procedure revision (4 observations),True,supplier_quality
+test-0038,8,2,1,1,outdated procedure revision (8 observations); missing training attendance record (2 observations),True,document_control
+test-0039,0,1,4,6,incomplete environmental reporting register (6 observations); missing supplier inspection record (4 observations),True,supplier_quality
+test-0040,1,5,4,1,missing training attendance record (5 observations); missing supplier inspection record (4 observations),True,supplier_quality
+test-0041,0,2,5,3,missing supplier inspection record (5 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0042,0,5,0,1,missing training attendance record (5 observations); incomplete environmental reporting register (1 observations),True,document_control
+test-0043,2,2,4,1,missing supplier inspection record (4 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0044,0,2,3,1,missing supplier inspection record (3 observations); missing training attendance record (2 observations),True,training_records
+test-0045,2,3,1,4,incomplete environmental reporting register (4 observations); missing training attendance record (3 observations),True,environmental_reporting
+test-0046,2,0,0,2,outdated procedure revision (2 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0047,0,0,0,6,incomplete environmental reporting register (6 observations); outdated procedure revision (0 observations),True,environmental_reporting
+test-0048,2,0,1,1,outdated procedure revision (2 observations); missing supplier inspection record (1 observations),False,document_control
+test-0049,1,0,3,3,missing supplier inspection record (3 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0050,1,0,3,2,missing supplier inspection record (3 observations); incomplete environmental reporting register (2 observations),True,environmental_reporting
+test-0051,4,1,1,1,outdated procedure revision (4 observations); missing training attendance record (1 observations),True,document_control
+test-0052,3,0,1,1,outdated procedure revision (3 observations); missing supplier inspection record (1 observations),True,document_control
+test-0053,2,6,1,0,missing training attendance record (6 observations); outdated procedure revision (2 observations),True,training_records
+test-0054,1,2,1,0,missing training attendance record (2 observations); outdated procedure revision (1 observations),True,training_records
+test-0055,2,0,0,2,outdated procedure revision (2 observations); incomplete environmental reporting register (2 observations),True,environmental_reporting
+test-0056,0,1,0,4,incomplete environmental reporting register (4 observations); missing training attendance record (1 observations),False,environmental_reporting
+test-0057,0,2,0,1,missing training attendance record (2 observations); incomplete environmental reporting register (1 observations),False,training_records
+test-0058,2,11,0,0,missing training attendance record (11 observations); outdated procedure revision (2 observations),True,training_records
+test-0059,3,1,5,3,missing supplier inspection record (5 observations); outdated procedure revision (3 observations),True,supplier_quality
+test-0060,1,10,1,1,missing training attendance record (10 observations); outdated procedure revision (1 observations),True,training_records
+test-0061,3,0,2,0,outdated procedure revision (3 observations); missing supplier inspection record (2 observations),True,document_control
+test-0062,1,0,3,2,missing supplier inspection record (3 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0063,1,1,2,5,incomplete environmental reporting register (5 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0064,4,2,0,1,outdated procedure revision (4 observations); missing training attendance record (2 observations),False,document_control
+test-0065,3,1,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (3 observations),True,document_control
+test-0066,0,0,5,3,missing supplier inspection record (5 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0067,3,0,3,2,outdated procedure revision (3 observations); missing supplier inspection record (3 observations),True,document_control
+test-0068,1,1,5,1,missing supplier inspection record (5 observations); outdated procedure revision (1 observations),True,training_records
+test-0069,2,0,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0070,0,3,2,1,missing training attendance record (3 observations); missing supplier inspection record (2 observations),False,training_records
+test-0071,2,0,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0072,0,1,5,2,missing supplier inspection record (5 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0073,0,1,4,9,incomplete environmental reporting register (9 observations); missing supplier inspection record (4 observations),True,environmental_reporting
+test-0074,0,1,5,0,missing supplier inspection record (5 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0075,1,4,4,2,missing training attendance record (4 observations); missing supplier inspection record (4 observations),True,training_records
+test-0076,1,4,1,4,missing training attendance record (4 observations); incomplete environmental reporting register (4 observations),False,training_records
+test-0077,1,3,1,2,missing training attendance record (3 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0078,2,0,1,0,outdated procedure revision (2 observations); missing supplier inspection record (1 observations),True,training_records
+test-0079,1,2,2,2,missing training attendance record (2 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0080,7,1,0,2,outdated procedure revision (7 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0081,4,0,0,0,outdated procedure revision (4 observations); missing training attendance record (0 observations),True,document_control
+test-0082,3,1,0,0,outdated procedure revision (3 observations); missing training attendance record (1 observations),True,document_control
+test-0083,0,1,4,2,missing supplier inspection record (4 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0084,0,2,0,4,incomplete environmental reporting register (4 observations); missing training attendance record (2 observations),False,environmental_reporting
+test-0085,0,1,2,3,incomplete environmental reporting register (3 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0086,4,0,0,2,outdated procedure revision (4 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0087,2,1,0,3,incomplete environmental reporting register (3 observations); outdated procedure revision (2 observations),True,document_control
+test-0088,1,1,1,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0089,0,1,5,1,missing supplier inspection record (5 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0090,7,2,0,1,outdated procedure revision (7 observations); missing training attendance record (2 observations),False,document_control
+test-0091,6,0,2,0,outdated procedure revision (6 observations); missing supplier inspection record (2 observations),True,document_control
+test-0092,3,2,2,3,outdated procedure revision (3 observations); incomplete environmental reporting register (3 observations),True,environmental_reporting
+test-0093,1,6,0,0,missing training attendance record (6 observations); outdated procedure revision (1 observations),True,training_records
+test-0094,0,8,1,1,missing training attendance record (8 observations); missing supplier inspection record (1 observations),True,training_records
+test-0095,2,2,1,0,outdated procedure revision (2 observations); missing training attendance record (2 observations),True,document_control
+test-0096,1,0,2,6,incomplete environmental reporting register (6 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0097,0,0,5,0,missing supplier inspection record (5 observations); outdated procedure revision (0 observations),True,supplier_quality
+test-0098,2,4,2,0,missing training attendance record (4 observations); outdated procedure revision (2 observations),True,training_records
+test-0099,0,2,2,5,incomplete environmental reporting register (5 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0100,3,4,1,0,missing training attendance record (4 observations); outdated procedure revision (3 observations),True,training_records
+test-0101,0,8,1,1,missing training attendance record (8 observations); missing supplier inspection record (1 observations),False,training_records
+test-0102,2,0,1,4,incomplete environmental reporting register (4 observations); outdated procedure revision (2 observations),False,environmental_reporting
+test-0103,3,4,1,0,missing training attendance record (4 observations); outdated procedure revision (3 observations),True,training_records
+test-0104,2,0,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0105,0,1,3,1,missing supplier inspection record (3 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0106,3,0,1,5,incomplete environmental reporting register (5 observations); outdated procedure revision (3 observations),False,environmental_reporting
+test-0107,5,1,1,0,outdated procedure revision (5 observations); missing training attendance record (1 observations),True,document_control
+test-0108,1,3,1,2,missing training attendance record (3 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0109,2,4,2,1,missing training attendance record (4 observations); outdated procedure revision (2 observations),True,document_control
+test-0110,2,2,1,1,outdated procedure revision (2 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0111,2,4,0,1,missing training attendance record (4 observations); outdated procedure revision (2 observations),True,training_records
+test-0112,1,1,4,2,missing supplier inspection record (4 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0113,1,1,7,1,missing supplier inspection record (7 observations); outdated procedure revision (1 observations),False,supplier_quality
+test-0114,3,6,2,2,missing training attendance record (6 observations); outdated procedure revision (3 observations),True,training_records
+test-0115,4,2,1,4,outdated procedure revision (4 observations); incomplete environmental reporting register (4 observations),True,document_control
+test-0116,1,3,0,0,missing training attendance record (3 observations); outdated procedure revision (1 observations),True,document_control
+test-0117,1,0,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0118,2,2,1,5,incomplete environmental reporting register (5 observations); outdated procedure revision (2 observations),False,environmental_reporting
+test-0119,1,7,0,1,missing training attendance record (7 observations); outdated procedure revision (1 observations),True,training_records
+test-0120,0,2,4,1,missing supplier inspection record (4 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0121,2,6,0,1,missing training attendance record (6 observations); outdated procedure revision (2 observations),True,training_records
+test-0122,2,1,0,2,outdated procedure revision (2 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0123,0,3,1,2,missing training attendance record (3 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0124,1,1,0,5,incomplete environmental reporting register (5 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0125,0,1,4,5,incomplete environmental reporting register (5 observations); missing supplier inspection record (4 observations),True,environmental_reporting
+test-0126,3,1,2,1,outdated procedure revision (3 observations); missing supplier inspection record (2 observations),False,document_control
+test-0127,2,1,3,0,missing supplier inspection record (3 observations); outdated procedure revision (2 observations),False,document_control
+test-0128,2,0,9,1,missing supplier inspection record (9 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0129,2,0,3,4,incomplete environmental reporting register (4 observations); missing supplier inspection record (3 observations),True,environmental_reporting
+test-0130,1,0,1,3,incomplete environmental reporting register (3 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0131,2,1,4,0,missing supplier inspection record (4 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0132,0,5,0,2,missing training attendance record (5 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0133,1,2,0,8,incomplete environmental reporting register (8 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0134,0,0,6,3,missing supplier inspection record (6 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0135,0,2,4,4,missing supplier inspection record (4 observations); incomplete environmental reporting register (4 observations),True,supplier_quality
+test-0136,4,1,1,1,outdated procedure revision (4 observations); missing training attendance record (1 observations),False,document_control
+test-0137,0,4,2,1,missing training attendance record (4 observations); missing supplier inspection record (2 observations),True,training_records
+test-0138,1,4,0,0,missing training attendance record (4 observations); outdated procedure revision (1 observations),True,training_records
+test-0139,2,0,0,5,incomplete environmental reporting register (5 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0140,1,4,3,0,missing training attendance record (4 observations); missing supplier inspection record (3 observations),True,training_records
+test-0141,5,1,3,0,outdated procedure revision (5 observations); missing supplier inspection record (3 observations),True,document_control
+test-0142,0,1,4,8,incomplete environmental reporting register (8 observations); missing supplier inspection record (4 observations),True,environmental_reporting
+test-0143,0,2,1,4,incomplete environmental reporting register (4 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0144,1,5,11,1,missing supplier inspection record (11 observations); missing training attendance record (5 observations),True,supplier_quality
+test-0145,2,2,2,7,incomplete environmental reporting register (7 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0146,3,0,3,6,incomplete environmental reporting register (6 observations); outdated procedure revision (3 observations),True,environmental_reporting
+test-0147,4,0,2,1,outdated procedure revision (4 observations); missing supplier inspection record (2 observations),True,document_control
+test-0148,1,3,0,2,missing training attendance record (3 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0149,1,1,5,1,missing supplier inspection record (5 observations); outdated procedure revision (1 observations),True,supplier_quality
+test-0150,1,4,0,0,missing training attendance record (4 observations); outdated procedure revision (1 observations),True,training_records
+test-0151,0,1,3,1,missing supplier inspection record (3 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0152,9,1,1,1,outdated procedure revision (9 observations); missing training attendance record (1 observations),False,document_control
+test-0153,1,1,6,2,missing supplier inspection record (6 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0154,6,0,1,1,outdated procedure revision (6 observations); missing supplier inspection record (1 observations),True,document_control
+test-0155,3,1,2,3,outdated procedure revision (3 observations); incomplete environmental reporting register (3 observations),True,document_control
+test-0156,6,0,1,0,outdated procedure revision (6 observations); missing supplier inspection record (1 observations),True,document_control
+test-0157,0,0,2,6,incomplete environmental reporting register (6 observations); missing supplier inspection record (2 observations),False,environmental_reporting
+test-0158,4,4,2,0,outdated procedure revision (4 observations); missing training attendance record (4 observations),True,document_control
+test-0159,0,1,2,6,incomplete environmental reporting register (6 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0160,0,2,1,1,missing training attendance record (2 observations); missing supplier inspection record (1 observations),True,supplier_quality
+test-0161,1,0,3,4,incomplete environmental reporting register (4 observations); missing supplier inspection record (3 observations),True,environmental_reporting
+test-0162,0,6,0,2,missing training attendance record (6 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0163,3,1,5,3,missing supplier inspection record (5 observations); outdated procedure revision (3 observations),True,supplier_quality
+test-0164,4,0,3,0,outdated procedure revision (4 observations); missing supplier inspection record (3 observations),True,supplier_quality
+test-0165,2,1,0,3,incomplete environmental reporting register (3 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0166,1,2,6,1,missing supplier inspection record (6 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0167,2,2,0,5,incomplete environmental reporting register (5 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0168,3,2,3,1,outdated procedure revision (3 observations); missing supplier inspection record (3 observations),True,supplier_quality
+test-0169,0,1,1,5,incomplete environmental reporting register (5 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0170,1,2,2,2,missing training attendance record (2 observations); missing supplier inspection record (2 observations),True,training_records
+test-0171,5,0,4,0,outdated procedure revision (5 observations); missing supplier inspection record (4 observations),True,document_control
+test-0172,3,2,1,1,outdated procedure revision (3 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0173,2,7,0,2,missing training attendance record (7 observations); outdated procedure revision (2 observations),True,training_records
+test-0174,2,2,1,2,outdated procedure revision (2 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0175,0,1,4,0,missing supplier inspection record (4 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0176,1,1,6,2,missing supplier inspection record (6 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0177,2,1,1,8,incomplete environmental reporting register (8 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0178,10,2,2,2,outdated procedure revision (10 observations); missing training attendance record (2 observations),True,document_control
+test-0179,3,5,1,3,missing training attendance record (5 observations); outdated procedure revision (3 observations),True,environmental_reporting
+test-0180,2,0,0,3,incomplete environmental reporting register (3 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0181,5,2,1,2,outdated procedure revision (5 observations); missing training attendance record (2 observations),True,document_control
+test-0182,5,0,2,0,outdated procedure revision (5 observations); missing supplier inspection record (2 observations),False,document_control
+test-0183,3,1,0,2,outdated procedure revision (3 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0184,3,0,2,2,outdated procedure revision (3 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0185,5,1,4,0,outdated procedure revision (5 observations); missing supplier inspection record (4 observations),True,document_control
+test-0186,4,3,1,0,outdated procedure revision (4 observations); missing training attendance record (3 observations),False,training_records
+test-0187,0,1,5,0,missing supplier inspection record (5 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0188,1,0,1,0,outdated procedure revision (1 observations); missing supplier inspection record (1 observations),True,supplier_quality
+test-0189,0,1,0,1,missing training attendance record (1 observations); incomplete environmental reporting register (1 observations),False,training_records
+test-0190,3,1,5,4,missing supplier inspection record (5 observations); incomplete environmental reporting register (4 observations),True,supplier_quality
+test-0191,0,3,4,1,missing supplier inspection record (4 observations); missing training attendance record (3 observations),False,supplier_quality
+test-0192,0,1,2,2,missing supplier inspection record (2 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0193,1,5,1,8,incomplete environmental reporting register (8 observations); missing training attendance record (5 observations),True,environmental_reporting
+test-0194,2,1,3,1,missing supplier inspection record (3 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0195,2,0,1,2,outdated procedure revision (2 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0196,0,0,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (0 observations),True,environmental_reporting
+test-0197,1,2,3,0,missing supplier inspection record (3 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0198,2,3,2,0,missing training attendance record (3 observations); outdated procedure revision (2 observations),True,training_records
+test-0199,5,0,5,0,outdated procedure revision (5 observations); missing supplier inspection record (5 observations),True,supplier_quality
+test-0200,1,0,2,5,incomplete environmental reporting register (5 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0201,5,0,3,0,outdated procedure revision (5 observations); missing supplier inspection record (3 observations),True,document_control
+test-0202,5,1,3,3,outdated procedure revision (5 observations); missing supplier inspection record (3 observations),True,document_control
+test-0203,2,0,2,3,incomplete environmental reporting register (3 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0204,1,7,1,0,missing training attendance record (7 observations); outdated procedure revision (1 observations),True,training_records
+test-0205,0,3,4,1,missing supplier inspection record (4 observations); missing training attendance record (3 observations),True,supplier_quality
+test-0206,0,1,4,3,missing supplier inspection record (4 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0207,4,2,5,1,missing supplier inspection record (5 observations); outdated procedure revision (4 observations),True,document_control
+test-0208,1,4,5,3,missing supplier inspection record (5 observations); missing training attendance record (4 observations),True,training_records
+test-0209,5,0,1,2,outdated procedure revision (5 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0210,1,1,1,1,outdated procedure revision (1 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0211,0,7,1,3,missing training attendance record (7 observations); incomplete environmental reporting register (3 observations),True,training_records
+test-0212,1,2,2,0,missing training attendance record (2 observations); missing supplier inspection record (2 observations),True,document_control
+test-0213,3,1,0,1,outdated procedure revision (3 observations); missing training attendance record (1 observations),False,document_control
+test-0214,1,3,0,5,incomplete environmental reporting register (5 observations); missing training attendance record (3 observations),True,environmental_reporting
+test-0215,2,1,1,6,incomplete environmental reporting register (6 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0216,8,0,1,3,outdated procedure revision (8 observations); incomplete environmental reporting register (3 observations),True,document_control
+test-0217,1,3,2,2,missing training attendance record (3 observations); missing supplier inspection record (2 observations),True,supplier_quality
+test-0218,1,0,0,0,outdated procedure revision (1 observations); missing training attendance record (0 observations),True,document_control
+test-0219,0,0,2,0,missing supplier inspection record (2 observations); outdated procedure revision (0 observations),True,supplier_quality
+test-0220,0,3,0,1,missing training attendance record (3 observations); incomplete environmental reporting register (1 observations),True,training_records
+test-0221,1,5,1,1,missing training attendance record (5 observations); outdated procedure revision (1 observations),True,training_records
+test-0222,1,1,5,5,missing supplier inspection record (5 observations); incomplete environmental reporting register (5 observations),True,environmental_reporting
+test-0223,6,1,1,1,outdated procedure revision (6 observations); missing training attendance record (1 observations),True,document_control
+test-0224,0,3,1,2,missing training attendance record (3 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0225,2,1,4,0,missing supplier inspection record (4 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0226,0,1,1,4,incomplete environmental reporting register (4 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0227,1,0,4,0,missing supplier inspection record (4 observations); outdated procedure revision (1 observations),True,document_control
+test-0228,1,2,3,2,missing supplier inspection record (3 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0229,2,1,1,12,incomplete environmental reporting register (12 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0230,1,3,3,2,missing training attendance record (3 observations); missing supplier inspection record (3 observations),True,training_records
+test-0231,0,0,3,1,missing supplier inspection record (3 observations); incomplete environmental reporting register (1 observations),True,supplier_quality
+test-0232,1,0,1,1,outdated procedure revision (1 observations); missing supplier inspection record (1 observations),True,environmental_reporting
+test-0233,1,2,0,2,missing training attendance record (2 observations); incomplete environmental reporting register (2 observations),True,environmental_reporting
+test-0234,2,4,0,0,missing training attendance record (4 observations); outdated procedure revision (2 observations),True,document_control
+test-0235,0,0,4,1,missing supplier inspection record (4 observations); incomplete environmental reporting register (1 observations),True,supplier_quality
+test-0236,10,3,1,0,outdated procedure revision (10 observations); missing training attendance record (3 observations),True,document_control
+test-0237,1,3,1,2,missing training attendance record (3 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0238,0,1,1,0,missing training attendance record (1 observations); missing supplier inspection record (1 observations),True,training_records
+test-0239,2,5,1,0,missing training attendance record (5 observations); outdated procedure revision (2 observations),False,document_control
+test-0240,2,6,0,1,missing training attendance record (6 observations); outdated procedure revision (2 observations),False,training_records
+test-0241,2,4,1,1,missing training attendance record (4 observations); outdated procedure revision (2 observations),True,training_records
+test-0242,1,0,1,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0243,1,1,3,4,incomplete environmental reporting register (4 observations); missing supplier inspection record (3 observations),True,environmental_reporting
+test-0244,7,1,6,1,outdated procedure revision (7 observations); missing supplier inspection record (6 observations),True,supplier_quality
+test-0245,1,0,2,1,missing supplier inspection record (2 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0246,1,0,0,3,incomplete environmental reporting register (3 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0247,1,3,1,6,incomplete environmental reporting register (6 observations); missing training attendance record (3 observations),True,environmental_reporting
+test-0248,1,1,4,2,missing supplier inspection record (4 observations); incomplete environmental reporting register (2 observations),False,supplier_quality
+test-0249,3,0,0,0,outdated procedure revision (3 observations); missing training attendance record (0 observations),True,document_control
+test-0250,4,0,3,0,outdated procedure revision (4 observations); missing supplier inspection record (3 observations),True,supplier_quality
+test-0251,2,3,0,1,missing training attendance record (3 observations); outdated procedure revision (2 observations),False,training_records
+test-0252,0,2,7,2,missing supplier inspection record (7 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0253,7,0,5,1,outdated procedure revision (7 observations); missing supplier inspection record (5 observations),True,supplier_quality
+test-0254,4,1,1,1,outdated procedure revision (4 observations); missing training attendance record (1 observations),True,document_control
+test-0255,2,7,0,0,missing training attendance record (7 observations); outdated procedure revision (2 observations),True,training_records
+test-0256,1,2,3,7,incomplete environmental reporting register (7 observations); missing supplier inspection record (3 observations),True,environmental_reporting
+test-0257,2,1,5,3,missing supplier inspection record (5 observations); incomplete environmental reporting register (3 observations),True,environmental_reporting
+test-0258,2,2,8,1,missing supplier inspection record (8 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0259,1,1,3,0,missing supplier inspection record (3 observations); outdated procedure revision (1 observations),False,supplier_quality
+test-0260,1,1,4,2,missing supplier inspection record (4 observations); incomplete environmental reporting register (2 observations),True,environmental_reporting
+test-0261,1,2,1,6,incomplete environmental reporting register (6 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0262,1,2,2,0,missing training attendance record (2 observations); missing supplier inspection record (2 observations),True,training_records
+test-0263,4,0,1,1,outdated procedure revision (4 observations); missing supplier inspection record (1 observations),True,document_control
+test-0264,8,1,1,1,outdated procedure revision (8 observations); missing training attendance record (1 observations),True,document_control
+test-0265,1,0,0,3,incomplete environmental reporting register (3 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0266,2,2,2,5,incomplete environmental reporting register (5 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0267,2,3,0,1,missing training attendance record (3 observations); outdated procedure revision (2 observations),True,document_control
+test-0268,2,5,1,0,missing training attendance record (5 observations); outdated procedure revision (2 observations),True,training_records
+test-0269,0,1,2,0,missing supplier inspection record (2 observations); missing training attendance record (1 observations),False,training_records
+test-0270,0,1,3,1,missing supplier inspection record (3 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0271,1,0,2,4,incomplete environmental reporting register (4 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0272,1,2,3,7,incomplete environmental reporting register (7 observations); missing supplier inspection record (3 observations),True,environmental_reporting
+test-0273,0,3,1,4,incomplete environmental reporting register (4 observations); missing training attendance record (3 observations),True,environmental_reporting
+test-0274,1,0,1,3,incomplete environmental reporting register (3 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0275,3,9,2,1,missing training attendance record (9 observations); outdated procedure revision (3 observations),True,training_records
+test-0276,3,1,8,0,missing supplier inspection record (8 observations); outdated procedure revision (3 observations),True,supplier_quality
+test-0277,3,2,2,2,outdated procedure revision (3 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0278,5,0,2,1,outdated procedure revision (5 observations); missing supplier inspection record (2 observations),True,document_control
+test-0279,3,0,2,1,outdated procedure revision (3 observations); missing supplier inspection record (2 observations),True,supplier_quality
+test-0280,1,2,2,4,incomplete environmental reporting register (4 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0281,0,1,1,4,incomplete environmental reporting register (4 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0282,6,2,2,0,outdated procedure revision (6 observations); missing training attendance record (2 observations),True,document_control
+test-0283,1,0,7,1,missing supplier inspection record (7 observations); outdated procedure revision (1 observations),True,supplier_quality
+test-0284,4,2,2,0,outdated procedure revision (4 observations); missing training attendance record (2 observations),True,document_control
+test-0285,1,1,3,2,missing supplier inspection record (3 observations); incomplete environmental reporting register (2 observations),True,environmental_reporting
+test-0286,2,4,5,1,missing supplier inspection record (5 observations); missing training attendance record (4 observations),True,supplier_quality
+test-0287,3,2,1,1,outdated procedure revision (3 observations); missing training attendance record (2 observations),True,document_control
+test-0288,4,4,3,2,outdated procedure revision (4 observations); missing training attendance record (4 observations),True,training_records
+test-0289,0,0,4,0,missing supplier inspection record (4 observations); outdated procedure revision (0 observations),True,supplier_quality
+test-0290,1,4,2,1,missing training attendance record (4 observations); missing supplier inspection record (2 observations),False,supplier_quality
+test-0291,1,2,2,5,incomplete environmental reporting register (5 observations); missing training attendance record (2 observations),False,supplier_quality
+test-0292,1,3,3,1,missing training attendance record (3 observations); missing supplier inspection record (3 observations),True,training_records
+test-0293,2,0,2,6,incomplete environmental reporting register (6 observations); outdated procedure revision (2 observations),True,document_control
+test-0294,1,2,1,1,missing training attendance record (2 observations); outdated procedure revision (1 observations),True,training_records
+test-0295,0,3,0,1,missing training attendance record (3 observations); incomplete environmental reporting register (1 observations),True,supplier_quality
+test-0296,4,1,0,1,outdated procedure revision (4 observations); missing training attendance record (1 observations),True,document_control
+test-0297,1,4,1,1,missing training attendance record (4 observations); outdated procedure revision (1 observations),True,training_records
+test-0298,0,0,3,1,missing supplier inspection record (3 observations); incomplete environmental reporting register (1 observations),True,environmental_reporting
+test-0299,1,3,4,6,incomplete environmental reporting register (6 observations); missing supplier inspection record (4 observations),True,environmental_reporting
+test-0300,0,0,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (0 observations),True,environmental_reporting
+test-0301,2,10,2,2,missing training attendance record (10 observations); outdated procedure revision (2 observations),True,training_records
+test-0302,3,0,1,0,outdated procedure revision (3 observations); missing supplier inspection record (1 observations),True,document_control
+test-0303,1,4,1,1,missing training attendance record (4 observations); outdated procedure revision (1 observations),True,training_records
+test-0304,2,4,0,2,missing training attendance record (4 observations); outdated procedure revision (2 observations),True,training_records
+test-0305,5,3,8,2,missing supplier inspection record (8 observations); outdated procedure revision (5 observations),True,document_control
+test-0306,3,0,3,6,incomplete environmental reporting register (6 observations); outdated procedure revision (3 observations),False,environmental_reporting
+test-0307,1,4,0,1,missing training attendance record (4 observations); outdated procedure revision (1 observations),True,training_records
+test-0308,7,2,0,0,outdated procedure revision (7 observations); missing training attendance record (2 observations),False,document_control
+test-0309,2,2,6,5,missing supplier inspection record (6 observations); incomplete environmental reporting register (5 observations),True,supplier_quality
+test-0310,1,4,2,2,missing training attendance record (4 observations); missing supplier inspection record (2 observations),True,training_records
+test-0311,0,1,0,5,incomplete environmental reporting register (5 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0312,3,4,3,1,missing training attendance record (4 observations); outdated procedure revision (3 observations),True,training_records
+test-0313,0,1,1,3,incomplete environmental reporting register (3 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0314,2,2,7,0,missing supplier inspection record (7 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0315,1,0,2,2,missing supplier inspection record (2 observations); incomplete environmental reporting register (2 observations),False,environmental_reporting
+test-0316,0,3,3,2,missing training attendance record (3 observations); missing supplier inspection record (3 observations),True,supplier_quality
+test-0317,6,7,1,0,missing training attendance record (7 observations); outdated procedure revision (6 observations),False,training_records
+test-0318,4,2,0,3,outdated procedure revision (4 observations); incomplete environmental reporting register (3 observations),True,document_control
+test-0319,1,2,3,2,missing supplier inspection record (3 observations); missing training attendance record (2 observations),True,training_records
+test-0320,1,0,3,1,missing supplier inspection record (3 observations); outdated procedure revision (1 observations),True,supplier_quality
+test-0321,1,5,0,1,missing training attendance record (5 observations); outdated procedure revision (1 observations),True,training_records
+test-0322,2,11,3,0,missing training attendance record (11 observations); missing supplier inspection record (3 observations),True,training_records
+test-0323,0,1,2,1,missing supplier inspection record (2 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0324,0,4,0,1,missing training attendance record (4 observations); incomplete environmental reporting register (1 observations),True,training_records
+test-0325,2,1,2,2,outdated procedure revision (2 observations); missing supplier inspection record (2 observations),True,supplier_quality
+test-0326,1,2,2,2,missing training attendance record (2 observations); missing supplier inspection record (2 observations),False,environmental_reporting
+test-0327,0,1,6,1,missing supplier inspection record (6 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0328,1,1,2,0,missing supplier inspection record (2 observations); outdated procedure revision (1 observations),False,environmental_reporting
+test-0329,1,4,3,1,missing training attendance record (4 observations); missing supplier inspection record (3 observations),True,training_records
+test-0330,1,1,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),False,environmental_reporting
+test-0331,0,2,5,2,missing supplier inspection record (5 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0332,5,1,1,2,outdated procedure revision (5 observations); incomplete environmental reporting register (2 observations),False,document_control
+test-0333,6,0,3,0,outdated procedure revision (6 observations); missing supplier inspection record (3 observations),True,document_control
+test-0334,1,6,3,1,missing training attendance record (6 observations); missing supplier inspection record (3 observations),True,training_records
+test-0335,1,1,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0336,2,1,3,0,missing supplier inspection record (3 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0337,2,2,1,6,incomplete environmental reporting register (6 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0338,0,3,4,1,missing supplier inspection record (4 observations); missing training attendance record (3 observations),True,supplier_quality
+test-0339,1,6,2,2,missing training attendance record (6 observations); missing supplier inspection record (2 observations),False,training_records
+test-0340,2,2,0,1,outdated procedure revision (2 observations); missing training attendance record (2 observations),True,document_control
+test-0341,2,3,1,6,incomplete environmental reporting register (6 observations); missing training attendance record (3 observations),True,environmental_reporting
+test-0342,1,7,1,2,missing training attendance record (7 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0343,1,2,3,1,missing supplier inspection record (3 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0344,1,6,3,1,missing training attendance record (6 observations); missing supplier inspection record (3 observations),True,training_records
+test-0345,1,2,3,1,missing supplier inspection record (3 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0346,3,0,1,5,incomplete environmental reporting register (5 observations); outdated procedure revision (3 observations),True,environmental_reporting
+test-0347,1,2,7,0,missing supplier inspection record (7 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0348,0,1,5,3,missing supplier inspection record (5 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0349,0,7,0,0,missing training attendance record (7 observations); outdated procedure revision (0 observations),True,training_records
+test-0350,0,2,3,2,missing supplier inspection record (3 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0351,1,1,1,2,incomplete environmental reporting register (2 observations); outdated procedure revision (1 observations),False,environmental_reporting
+test-0352,1,2,2,2,missing training attendance record (2 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0353,2,2,2,4,incomplete environmental reporting register (4 observations); outdated procedure revision (2 observations),True,training_records
+test-0354,2,1,8,1,missing supplier inspection record (8 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0355,0,0,0,6,incomplete environmental reporting register (6 observations); outdated procedure revision (0 observations),True,environmental_reporting
+test-0356,1,1,4,1,missing supplier inspection record (4 observations); outdated procedure revision (1 observations),False,supplier_quality
+test-0357,0,2,3,0,missing supplier inspection record (3 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0358,2,0,0,0,outdated procedure revision (2 observations); missing training attendance record (0 observations),True,document_control
+test-0359,1,0,1,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0360,1,3,0,7,incomplete environmental reporting register (7 observations); missing training attendance record (3 observations),True,training_records
+test-0361,3,3,0,2,outdated procedure revision (3 observations); missing training attendance record (3 observations),True,training_records
+test-0362,0,0,1,6,incomplete environmental reporting register (6 observations); missing supplier inspection record (1 observations),True,environmental_reporting
+test-0363,3,3,3,3,outdated procedure revision (3 observations); missing training attendance record (3 observations),False,environmental_reporting
+test-0364,0,1,1,6,incomplete environmental reporting register (6 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0365,1,2,0,3,incomplete environmental reporting register (3 observations); missing training attendance record (2 observations),True,training_records
+test-0366,0,0,1,2,incomplete environmental reporting register (2 observations); missing supplier inspection record (1 observations),False,environmental_reporting
+test-0367,1,2,1,0,missing training attendance record (2 observations); outdated procedure revision (1 observations),True,training_records
+test-0368,0,7,0,1,missing training attendance record (7 observations); incomplete environmental reporting register (1 observations),True,training_records
+test-0369,2,3,2,2,missing training attendance record (3 observations); outdated procedure revision (2 observations),True,training_records
+test-0370,1,1,2,2,missing supplier inspection record (2 observations); incomplete environmental reporting register (2 observations),True,supplier_quality
+test-0371,2,0,3,3,missing supplier inspection record (3 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0372,6,0,2,1,outdated procedure revision (6 observations); missing supplier inspection record (2 observations),True,document_control
+test-0373,1,3,3,1,missing training attendance record (3 observations); missing supplier inspection record (3 observations),True,training_records
+test-0374,1,0,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0375,1,2,0,5,incomplete environmental reporting register (5 observations); missing training attendance record (2 observations),True,environmental_reporting
+test-0376,4,4,1,1,outdated procedure revision (4 observations); missing training attendance record (4 observations),True,training_records
+test-0377,1,1,2,4,incomplete environmental reporting register (4 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0378,3,2,2,0,outdated procedure revision (3 observations); missing training attendance record (2 observations),True,document_control
+test-0379,4,1,4,3,outdated procedure revision (4 observations); missing supplier inspection record (4 observations),True,supplier_quality
+test-0380,5,1,0,1,outdated procedure revision (5 observations); missing training attendance record (1 observations),True,document_control
+test-0381,2,5,1,6,incomplete environmental reporting register (6 observations); missing training attendance record (5 observations),True,environmental_reporting
+test-0382,3,2,0,3,outdated procedure revision (3 observations); incomplete environmental reporting register (3 observations),True,document_control
+test-0383,1,0,1,2,incomplete environmental reporting register (2 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0384,4,0,1,0,outdated procedure revision (4 observations); missing supplier inspection record (1 observations),True,document_control
+test-0385,2,1,2,2,outdated procedure revision (2 observations); missing supplier inspection record (2 observations),True,document_control
+test-0386,1,4,0,1,missing training attendance record (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0387,2,2,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0388,3,3,3,3,outdated procedure revision (3 observations); missing training attendance record (3 observations),True,training_records
+test-0389,2,5,0,1,missing training attendance record (5 observations); outdated procedure revision (2 observations),True,training_records
+test-0390,2,4,6,0,missing supplier inspection record (6 observations); missing training attendance record (4 observations),True,training_records
+test-0391,2,1,1,1,outdated procedure revision (2 observations); missing training attendance record (1 observations),True,document_control
+test-0392,7,2,2,2,outdated procedure revision (7 observations); missing training attendance record (2 observations),True,training_records
+test-0393,2,2,7,0,missing supplier inspection record (7 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0394,6,1,1,1,outdated procedure revision (6 observations); missing training attendance record (1 observations),True,document_control
+test-0395,2,6,0,2,missing training attendance record (6 observations); outdated procedure revision (2 observations),False,document_control
+test-0396,2,0,9,0,missing supplier inspection record (9 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0397,4,4,1,3,outdated procedure revision (4 observations); missing training attendance record (4 observations),True,environmental_reporting
+test-0398,2,5,1,1,missing training attendance record (5 observations); outdated procedure revision (2 observations),True,document_control
+test-0399,0,4,2,2,missing training attendance record (4 observations); missing supplier inspection record (2 observations),False,training_records
+test-0400,1,7,0,0,missing training attendance record (7 observations); outdated procedure revision (1 observations),True,training_records
+test-0401,0,6,8,1,missing supplier inspection record (8 observations); missing training attendance record (6 observations),True,training_records
+test-0402,2,0,0,3,incomplete environmental reporting register (3 observations); outdated procedure revision (2 observations),False,environmental_reporting
+test-0403,0,9,3,1,missing training attendance record (9 observations); missing supplier inspection record (3 observations),True,training_records
+test-0404,4,7,1,2,missing training attendance record (7 observations); outdated procedure revision (4 observations),False,document_control
+test-0405,0,0,4,3,missing supplier inspection record (4 observations); incomplete environmental reporting register (3 observations),True,environmental_reporting
+test-0406,1,0,8,0,missing supplier inspection record (8 observations); outdated procedure revision (1 observations),False,supplier_quality
+test-0407,0,1,1,1,missing training attendance record (1 observations); missing supplier inspection record (1 observations),True,training_records
+test-0408,0,1,0,1,missing training attendance record (1 observations); incomplete environmental reporting register (1 observations),True,training_records
+test-0409,4,2,1,0,outdated procedure revision (4 observations); missing training attendance record (2 observations),True,document_control
+test-0410,1,1,1,5,incomplete environmental reporting register (5 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0411,3,7,1,2,missing training attendance record (7 observations); outdated procedure revision (3 observations),True,training_records
+test-0412,4,1,1,2,outdated procedure revision (4 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0413,1,3,3,2,missing training attendance record (3 observations); missing supplier inspection record (3 observations),True,training_records
+test-0414,1,0,9,0,missing supplier inspection record (9 observations); outdated procedure revision (1 observations),True,supplier_quality
+test-0415,7,0,2,1,outdated procedure revision (7 observations); missing supplier inspection record (2 observations),True,document_control
+test-0416,2,5,1,1,missing training attendance record (5 observations); outdated procedure revision (2 observations),True,training_records
+test-0417,4,4,0,2,outdated procedure revision (4 observations); missing training attendance record (4 observations),True,document_control
+test-0418,1,2,5,4,missing supplier inspection record (5 observations); incomplete environmental reporting register (4 observations),True,supplier_quality
+test-0419,0,0,2,5,incomplete environmental reporting register (5 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0420,1,2,4,1,missing supplier inspection record (4 observations); missing training attendance record (2 observations),False,supplier_quality
+test-0421,2,2,2,3,incomplete environmental reporting register (3 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0422,1,1,2,7,incomplete environmental reporting register (7 observations); missing supplier inspection record (2 observations),False,environmental_reporting
+test-0423,3,3,1,1,outdated procedure revision (3 observations); missing training attendance record (3 observations),True,training_records
+test-0424,1,1,3,4,incomplete environmental reporting register (4 observations); missing supplier inspection record (3 observations),True,environmental_reporting
+test-0425,3,1,6,3,missing supplier inspection record (6 observations); outdated procedure revision (3 observations),True,supplier_quality
+test-0426,2,5,0,3,missing training attendance record (5 observations); incomplete environmental reporting register (3 observations),True,training_records
+test-0427,0,0,0,5,incomplete environmental reporting register (5 observations); outdated procedure revision (0 observations),True,environmental_reporting
+test-0428,1,0,0,1,outdated procedure revision (1 observations); incomplete environmental reporting register (1 observations),True,document_control
+test-0429,8,0,1,0,outdated procedure revision (8 observations); missing supplier inspection record (1 observations),True,document_control
+test-0430,5,2,1,4,outdated procedure revision (5 observations); incomplete environmental reporting register (4 observations),True,document_control
+test-0431,0,5,1,2,missing training attendance record (5 observations); incomplete environmental reporting register (2 observations),False,training_records
+test-0432,8,2,0,2,outdated procedure revision (8 observations); missing training attendance record (2 observations),True,document_control
+test-0433,2,4,1,1,missing training attendance record (4 observations); outdated procedure revision (2 observations),True,training_records
+test-0434,2,0,0,0,outdated procedure revision (2 observations); missing training attendance record (0 observations),True,document_control
+test-0435,3,0,4,0,missing supplier inspection record (4 observations); outdated procedure revision (3 observations),True,supplier_quality
+test-0436,1,7,1,1,missing training attendance record (7 observations); outdated procedure revision (1 observations),True,training_records
+test-0437,1,2,1,0,missing training attendance record (2 observations); outdated procedure revision (1 observations),True,document_control
+test-0438,0,0,1,1,missing supplier inspection record (1 observations); incomplete environmental reporting register (1 observations),True,supplier_quality
+test-0439,3,2,1,0,outdated procedure revision (3 observations); missing training attendance record (2 observations),False,document_control
+test-0440,0,6,1,0,missing training attendance record (6 observations); missing supplier inspection record (1 observations),False,training_records
+test-0441,1,2,4,1,missing supplier inspection record (4 observations); missing training attendance record (2 observations),True,supplier_quality
+test-0442,4,2,0,1,outdated procedure revision (4 observations); missing training attendance record (2 observations),False,document_control
+test-0443,1,1,4,3,missing supplier inspection record (4 observations); incomplete environmental reporting register (3 observations),True,environmental_reporting
+test-0444,7,3,3,2,outdated procedure revision (7 observations); missing training attendance record (3 observations),True,document_control
+test-0445,0,0,2,3,incomplete environmental reporting register (3 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0446,3,1,1,3,outdated procedure revision (3 observations); incomplete environmental reporting register (3 observations),False,environmental_reporting
+test-0447,0,0,5,3,missing supplier inspection record (5 observations); incomplete environmental reporting register (3 observations),True,environmental_reporting
+test-0448,0,4,3,8,incomplete environmental reporting register (8 observations); missing training attendance record (4 observations),True,environmental_reporting
+test-0449,2,0,2,0,outdated procedure revision (2 observations); missing supplier inspection record (2 observations),True,document_control
+test-0450,7,2,0,2,outdated procedure revision (7 observations); missing training attendance record (2 observations),True,document_control
+test-0451,3,2,1,6,incomplete environmental reporting register (6 observations); outdated procedure revision (3 observations),True,environmental_reporting
+test-0452,6,3,0,1,outdated procedure revision (6 observations); missing training attendance record (3 observations),True,document_control
+test-0453,1,1,0,3,incomplete environmental reporting register (3 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0454,2,1,0,2,outdated procedure revision (2 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0455,5,0,1,2,outdated procedure revision (5 observations); incomplete environmental reporting register (2 observations),True,document_control
+test-0456,2,0,0,5,incomplete environmental reporting register (5 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0457,3,1,0,1,outdated procedure revision (3 observations); missing training attendance record (1 observations),False,document_control
+test-0458,1,1,1,2,incomplete environmental reporting register (2 observations); outdated procedure revision (1 observations),True,supplier_quality
+test-0459,1,0,0,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0460,1,2,3,3,missing supplier inspection record (3 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0461,0,0,8,0,missing supplier inspection record (8 observations); outdated procedure revision (0 observations),True,supplier_quality
+test-0462,7,0,1,1,outdated procedure revision (7 observations); missing supplier inspection record (1 observations),True,document_control
+test-0463,1,1,2,0,missing supplier inspection record (2 observations); outdated procedure revision (1 observations),True,supplier_quality
+test-0464,0,3,0,6,incomplete environmental reporting register (6 observations); missing training attendance record (3 observations),True,environmental_reporting
+test-0465,2,2,1,3,incomplete environmental reporting register (3 observations); outdated procedure revision (2 observations),True,environmental_reporting
+test-0466,2,3,1,2,missing training attendance record (3 observations); outdated procedure revision (2 observations),True,training_records
+test-0467,0,1,0,4,incomplete environmental reporting register (4 observations); missing training attendance record (1 observations),True,environmental_reporting
+test-0468,7,0,0,1,outdated procedure revision (7 observations); incomplete environmental reporting register (1 observations),True,document_control
+test-0469,2,1,9,2,missing supplier inspection record (9 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0470,0,9,0,0,missing training attendance record (9 observations); outdated procedure revision (0 observations),True,training_records
+test-0471,0,4,1,2,missing training attendance record (4 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0472,0,4,1,0,missing training attendance record (4 observations); missing supplier inspection record (1 observations),True,training_records
+test-0473,6,0,0,5,outdated procedure revision (6 observations); incomplete environmental reporting register (5 observations),True,document_control
+test-0474,1,0,7,1,missing supplier inspection record (7 observations); outdated procedure revision (1 observations),True,supplier_quality
+test-0475,2,8,2,0,missing training attendance record (8 observations); outdated procedure revision (2 observations),False,training_records
+test-0476,2,5,4,0,missing training attendance record (5 observations); missing supplier inspection record (4 observations),True,supplier_quality
+test-0477,0,2,1,1,missing training attendance record (2 observations); missing supplier inspection record (1 observations),True,supplier_quality
+test-0478,0,1,1,2,incomplete environmental reporting register (2 observations); missing training attendance record (1 observations),False,environmental_reporting
+test-0479,0,1,2,7,incomplete environmental reporting register (7 observations); missing supplier inspection record (2 observations),True,environmental_reporting
+test-0480,3,0,1,4,incomplete environmental reporting register (4 observations); outdated procedure revision (3 observations),True,environmental_reporting
+test-0481,2,3,4,3,missing supplier inspection record (4 observations); missing training attendance record (3 observations),True,environmental_reporting
+test-0482,4,4,0,2,outdated procedure revision (4 observations); missing training attendance record (4 observations),True,training_records
+test-0483,0,2,0,1,missing training attendance record (2 observations); incomplete environmental reporting register (1 observations),True,training_records
+test-0484,0,0,0,2,incomplete environmental reporting register (2 observations); outdated procedure revision (0 observations),True,environmental_reporting
+test-0485,5,1,1,1,outdated procedure revision (5 observations); missing training attendance record (1 observations),True,document_control
+test-0486,2,0,6,2,missing supplier inspection record (6 observations); outdated procedure revision (2 observations),True,supplier_quality
+test-0487,1,3,0,1,missing training attendance record (3 observations); outdated procedure revision (1 observations),True,training_records
+test-0488,0,2,1,2,missing training attendance record (2 observations); incomplete environmental reporting register (2 observations),False,environmental_reporting
+test-0489,2,0,2,1,outdated procedure revision (2 observations); missing supplier inspection record (2 observations),True,supplier_quality
+test-0490,1,7,1,2,missing training attendance record (7 observations); incomplete environmental reporting register (2 observations),True,training_records
+test-0491,1,3,3,0,missing training attendance record (3 observations); missing supplier inspection record (3 observations),True,supplier_quality
+test-0492,0,0,1,5,incomplete environmental reporting register (5 observations); missing supplier inspection record (1 observations),True,environmental_reporting
+test-0493,3,1,2,3,outdated procedure revision (3 observations); incomplete environmental reporting register (3 observations),True,supplier_quality
+test-0494,1,3,0,3,missing training attendance record (3 observations); incomplete environmental reporting register (3 observations),True,training_records
+test-0495,3,0,3,3,outdated procedure revision (3 observations); missing supplier inspection record (3 observations),False,document_control
+test-0496,1,0,1,4,incomplete environmental reporting register (4 observations); outdated procedure revision (1 observations),True,environmental_reporting
+test-0497,3,3,2,0,outdated procedure revision (3 observations); missing training attendance record (3 observations),True,training_records
+test-0498,0,1,5,1,missing supplier inspection record (5 observations); missing training attendance record (1 observations),True,supplier_quality
+test-0499,8,0,0,2,outdated procedure revision (8 observations); incomplete environmental reporting register (2 observations),True,document_control

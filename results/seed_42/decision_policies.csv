@@ -1,0 +1,7 @@
+seed,split,policy,n,review_ready,coverage,accuracy_when_emitted,supported_when_emitted,correct_and_emitted,top1_retrieval_accuracy
+42,test,model_only,500,500,1.0,0.794,,0.794,0.5
+42,test,model_plus_top1_rag,500,500,1.0,0.794,0.566,0.794,0.5
+42,test,verified_selective,500,272,0.544,0.9338235294117647,1.0,0.508,0.5
+42,shift,model_only,500,500,1.0,0.536,,0.536,0.31
+42,shift,model_plus_top1_rag,500,500,1.0,0.536,0.458,0.536,0.31
+42,shift,verified_selective,500,133,0.266,0.6165413533834586,1.0,0.164,0.31
